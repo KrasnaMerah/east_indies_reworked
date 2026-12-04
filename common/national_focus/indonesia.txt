@@ -19219,7 +19219,7 @@ focus_tree = {
 						has_full_control_of_state = PREV
 					}
 				}
-				1056 = {
+				1073 = {
 					controller = {
 						OR = {
 							tag = ROOT
@@ -19269,9 +19269,9 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					has_full_control_of_state = 1056
+					has_full_control_of_state = 1073
 				}
-				1056 = {
+				1073 = {
 					add_dynamic_modifier = { modifier = INS_expand_recruitment }
 				}
 			}

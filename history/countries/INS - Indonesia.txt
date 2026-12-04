@@ -260,6 +260,9 @@ INS_alimin = {
 INS_sarjono = {
 	set_character_flag = INS_imprisoned_flag
 }
+MNH_thomas_najoan = {
+	set_character_flag = INS_imprisoned_flag
+}
 
 #Underage characters
 INS_sk_trimurti = {

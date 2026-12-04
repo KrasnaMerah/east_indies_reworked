@@ -147,9 +147,9 @@ defined_text = { # Country
 				has_completed_focus = INS_merdeka
 				has_completed_focus = INS_expel_the_colonials
 				has_completed_focus = INS_break_the_chains
-			}
-			NOT = {
-				is_subject_of = HOL
+				NOT = {
+					is_subject_of = HOL
+				}
 			}
 		}
 		localization_key = INS_AIRFORCE_ELSE

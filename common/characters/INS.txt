@@ -362,6 +362,12 @@ characters = {
 						has_idea = INS_group_partai_nasional
 					}
 				}
+				NOT = {
+					has_country_leader = {
+						character = INS_mohammad_hatta
+						ruling_only = yes
+					}
+				}
 			}
 			visible = {
 				NOT = {
@@ -692,10 +698,10 @@ characters = {
 		name = INS_dr_sutomo
 		portraits = {
 			civilian = {
-				large = GFX_portrait_indonesia_sutomo
+				large = GFX_portrait_indonesia_dr_sutomo
 			}
 			army = {
-				small = GFX_idea_indonesia_sutomo
+				small = GFX_idea_indonesia_dr_sutomo
 			}
 		}
 		country_leader = {
@@ -2017,17 +2023,20 @@ characters = {
 						has_cosmetic_tag = INS_UNION
 					}
 				}
-				INS_is_volksaad_active_VISIBLE = yes
-			}
-			available = {
 				if = {
 					limit = {
 						original_tag = INS
 					}
 					OR = {
 						has_country_flag = INS_raad_member_kuneman
-						has_completed_focus = INSHOL_autonomous_dominion
-					}
+						has_completed_focus = INS_jewel_of_the_crown
+					} 
+					INS_is_volksaad_active_VISIBLE = yes
+				}
+			}
+			available = {
+				NOT = {
+					has_government = communism
 				}
 			}
 			traits = {
@@ -2857,11 +2866,11 @@ characters = {
 		name = INS_samuel_ratulangi
 		portraits = {
 			army = {
-				small = GFX_advisor_MNH_Ratulangi
-				large = GFX_portrait_MNH_Ratulangi_Army
+				small = GFX_idea_indonesia_sam_ratulangi
+				large = GFX_portrait_indonesia_sam_ratulangi_army
 			}
 			civilian = {
-				large = GFX_portrait_MNH_Ratulangi
+				large = GFX_portrait_indonesia_sam_ratulangi
 			}
 		}
 		advisor = {
@@ -4719,6 +4728,12 @@ characters = {
 			available = {
 				NOT = {
 					has_idea = INS_murk_boerstra_chief
+				}
+				if = {
+					limit = {
+						original_tag = INS
+					}
+					has_completed_focus = INS_strict_hierarchy
 				}
 			}
 			traits = {

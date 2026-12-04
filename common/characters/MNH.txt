@@ -120,7 +120,7 @@ characters = {
 	}
 
 	MNH_bernard_lapian = {
-		name = MNH_bernard_lapian
+		name = INS_bernard_lapian
 		portraits = {
 			army = {
 				small = GFX_idea_indonesia_bernard_lapian
@@ -146,7 +146,7 @@ characters = {
 	}
 
 	MNH_nani_wartabone = {
-		name = MNH_nani_wartabone
+		name = INS_nani_wartabone
 		portraits = {
 			army = {
 				small = GFX_idea_indonesia_abikusno #placeholder
@@ -166,7 +166,7 @@ characters = {
 			visible = {
 			}
 			traits = {
-				nationalist_agitator
+				INS_nationalist_scholar
 			}
 		}
 	}
@@ -200,6 +200,14 @@ characters = {
 			}
 			available = {
 				is_country_leader = no
+				if = {
+					limit = {
+						has_character_flag = INS_imprisoned_flag
+					}
+					NOT = {
+						has_character_flag = INS_imprisoned_flag
+					}
+				}
 			}
 			visible = {
 			}

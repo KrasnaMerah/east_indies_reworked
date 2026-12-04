@@ -2281,6 +2281,7 @@ on_actions = {
 					retire_country_leader = yes
 				}
 				BRM = {
+					drop_cosmetic_tag = yes
 					retire_character = BRM_cochrane
 					set_politics = {
 						ruling_party = democratic
@@ -3384,7 +3385,7 @@ on_actions = {
 				}
 				set_province_name = {
 					id = 4406
-					name = "Bogor"
+					name = JVA_VICTORY_POINTS_4406
 				}
 				set_province_name = {
 					id = 7381
@@ -3392,9 +3393,9 @@ on_actions = {
 				}
 				set_province_name = {
 					id = 12299
-					name = "Singapura"
+					name = MAL_VICTORY_POINTS_12299
 				}
-				1021 = { set_state_name = "Singapura" }
+				1058 = { set_state_name = JVA_STATE_1058 }
 				set_province_name = {
 					id = 7387
 					name = BRN_VICTORY_POINTS_7387
@@ -3413,7 +3414,7 @@ on_actions = {
 				333 = { add_core_of = MAL }
 				1083 = { add_core_of = MAL }
 				669 = { add_core_of = INS }
-				1047 = { add_core_of = INS }
+				1050 = { add_core_of = INS }
 				1057 = { add_core_of = INS }
 				741 = { add_core_of = VIN }
 				1067 = { add_core_of = VIN }
@@ -3432,6 +3433,15 @@ on_actions = {
 						autonomy_state = autonomy_free
 					}
 					release = MAL
+				}
+				BRM = {
+					drop_cosmetic_tag = yes
+					promote_character = BRM_myat_phaya_lat
+					set_party_name = {
+						ideology = neutrality
+						long_name = BRM_neutrality_party_independent
+						name = BRM_neutrality_party_independent
+					}
 				}
 				MAL = {
 					abandon_colony_tag = yes
@@ -3504,7 +3514,7 @@ on_actions = {
 					set_autonomy = { target = INS autonomy_state = autonomy_free }
 				}
 				INS = {
-					abandon_colony_tag = yes
+					drop_cosmetic_tag = yes
 					retire_country_leader = yes
 					set_popularities = {
 						democratic = 50
@@ -3543,6 +3553,11 @@ on_actions = {
 						election_frequency = 48
 						elections_allowed = yes
 					}
+					set_party_name = {
+						ideology = communism
+						long_name = IDC_communism_party
+						name = IDC_communism_party_long
+					}
 				}
 				721 = {
 					add_extra_state_shared_building_slots = 1
@@ -3577,7 +3592,8 @@ on_actions = {
 								}
 							}
 						}
-						abandon_colony_tag = yes
+						set_cosmetic_tag = BRM
+						leave_faction = yes
 						retire_character = BRM_archibald_cochrane
 						set_politics = {
 							ruling_party = democratic
@@ -3765,6 +3781,20 @@ on_actions = {
 						retire = yes
 					}
 				}
+				MNH = {
+					every_character = {
+						limit = {
+							has_trait = democratic_reformer
+						}
+						retire = yes
+					}
+					every_character = {
+						limit = {
+							has_trait = communist_revolutionary
+						}
+						retire = yes
+					}
+				}
 				INS = {
 					set_country_flag = INS_de_jonge_resigned
 					load_focus_tree = { tree = generic_focus keep_completed = no }
@@ -3876,7 +3906,7 @@ on_actions = {
 						clr_character_flag = INS_imprisoned_flag
 						set_portraits = {
 							army = {
-								small = GFX_idea_indonesia_thomas_nayoan
+								small = GFX_advisor_MNH_Thomas_Najoan
 							}
 						}
 					}
