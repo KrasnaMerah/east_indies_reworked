@@ -261,6 +261,25 @@ bookmarks = {
 			minor = yes
 			history = "ROM_BLITZKRIEG_DESC"
 			ideology = neutrality
+			required_dlc = { "To The Bitter End" }
+			version = to_the_bitter_end
+			ideas = {
+				ROM_king_carol_ii_ba
+				ROM_the_polish_romanian_alliance
+				ROM_armed_forces_fake_1939
+			}
+			focuses = {
+				ROM_relax_the_royal_dictatorship
+				ROM_once_again_across_the_tisza
+				ROM_the_capital_of_the_balkans
+			}
+		}
+
+		"ROM"={
+			minor = yes
+			history = "ROM_BLITZKRIEG_DESC"
+			ideology = neutrality
+			available = {  NOT = { has_dlc = "To The Bitter End" } }
 			version = base_game
 			ideas = {
 				ROM_king_carol_ii_hedonist
@@ -584,12 +603,14 @@ bookmarks = {
 			ideology = neutrality
 			version = base_game
 			ideas = {
-				deterrence
+				uncontrolled_exports
+				POL_april_constitution_4
+				POL_militarism_focus
 			}
 			focuses = {
-				POL_the_baltic_alliance
-				POL_draw_closer_to_britain
-				POL_seek_accommodation_with_germany
+				POL_prepare_for_the_inevitable
+				POL_camp_of_national_unity
+				POL_complete_plan_west
 			}
 		}
 		"SWI"={
@@ -840,8 +861,8 @@ bookmarks = {
 			required_dlc = { "Gotterdammerung" }
 			version = gotterdammerung
 			ideas = {
+				BEL_language_barriers_ns
 				BEL_chasseurs_ardennais_ns
-				BEL_scars_of_ww1_ns_fake
 				BEL_corruption_ns_fake
 			}
 			focuses = {
@@ -857,9 +878,9 @@ bookmarks = {
 			required_dlc = { "Gotterdammerung" "No Compromise, No Surrender" }
 			version = no_compromise_no_surrender
 			ideas = {
+				BEL_language_barriers_ns
 				BEL_chasseurs_ardennais_ns_ncns
-				BEL_scars_of_ww1_ns_fake
-				BEL_corruption_ns_fake
+				BEL_corruption_ns_fake_2
 			}
 			focuses = {
 				BEL_v_for_victory
@@ -925,9 +946,9 @@ bookmarks = {
 			required_dlc = { "No Compromise, No Surrender" }
 			version = no_compromise_no_surrender
 			ideas = {
-				PHI_island_nation_ns_fake
-				PHI_the_great_depression_ns_fake
-				PHI_philippine_army_ns_fake
+				PHI_island_nation_ns_fake_2
+				PHI_the_great_depression_ns_fake_2
+				PHI_philippine_army_ns_fake_2
 			}
 			focuses = {
 				PHI_appoint_macarthur

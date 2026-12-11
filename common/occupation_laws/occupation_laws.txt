@@ -163,7 +163,7 @@ autonomous_occupation = {
 				limit = { occupation_law = martial_law_occupation }
 				set_temp_variable = { resistance_limit = 35 }
 			}
-			resistance < autonomous_occupation # if we are under base resistance try to build compliance instead
+			resistance < resistance_limit # if we are under base resistance try to build compliance instead
 			add = 500
 		}
 	}
@@ -759,7 +759,41 @@ independent_rule = {
 
 	visible = {
 		original_tag = RAJ
-		has_completed_focus = RAJ_princely_states_policy
+		has_dlc = "Graveyard of Empires"
+		OR = {
+			AND = {
+				has_focus_tree = indian_focus_goe
+				has_completed_focus = RAJ_princely_states_policy
+			}
+			AND = {
+				NOT = {
+					has_focus_tree = indian_focus_goe
+				}
+				any_controlled_state = {
+					OR = {
+						is_core_of = MYS
+						is_core_of = HYD
+						is_core_of = MYS
+						is_core_of = RJP
+						is_core_of = CIP
+						is_core_of = WIS
+						is_core_of = SIN
+						is_core_of = KAS
+						is_core_of = KOL
+						is_core_of = KAS
+						is_core_of = WIS
+						is_core_of = NWF
+						is_core_of = MPU
+						is_core_of = KHL
+						is_core_of = FSS
+						is_core_of = SKK
+						is_core_of = RAS
+						is_core_of = KLT
+					}
+				}	
+			}
+		}
+
 		FROM = {
 			OR = {
 				original_tag = MYS
@@ -811,15 +845,49 @@ independent_rule = {
 }
 
 # The idea for this law is that we exploit the people to get us extra resources fast, but builds up resistance much quicker
-princely_subjugation= {
-	icon = 13
+princely_subjugation = {
+	icon = 14
 	sound_effect = "Martial_Law_Interface_Autonomous_Occupation_Unique_DEM"
 
 	fallback_law = military_governor_occupation
 
 	visible = {
 		original_tag = RAJ
-		has_completed_focus = RAJ_princely_states_policy
+		has_dlc = "Graveyard of Empires"
+		OR = {
+			AND = {
+				has_focus_tree = indian_focus_goe
+				has_completed_focus = RAJ_princely_states_policy
+			}
+			AND = {
+				NOT = {
+					has_focus_tree = indian_focus_goe
+				}
+				any_controlled_state = {
+					OR = {
+						is_core_of = MYS
+						is_core_of = HYD
+						is_core_of = MYS
+						is_core_of = RJP
+						is_core_of = CIP
+						is_core_of = WIS
+						is_core_of = SIN
+						is_core_of = KAS
+						is_core_of = KOL
+						is_core_of = KAS
+						is_core_of = WIS
+						is_core_of = NWF
+						is_core_of = MPU
+						is_core_of = KHL
+						is_core_of = FSS
+						is_core_of = SKK
+						is_core_of = RAS
+						is_core_of = KLT
+					}
+				}	
+			}	
+		}
+		
 		FROM = {
 			OR = {
 				original_tag = MYS
@@ -845,10 +913,10 @@ princely_subjugation= {
 	}
 
 	state_modifier = {
-		resistance_target 				= 0.20
+		resistance_target 				= 0.60
 		compliance_gain 				= -0.10
 		required_garrison_factor 		= 0.15
-		resistance_damage_to_garrison 	= 0.50
+		resistance_damage_to_garrison 	= -0.10
 		local_factories 				= 0.60
 		local_resources 				= 0.60
 

@@ -888,13 +888,6 @@ form_gran_colombia_category = {
 		}
 
 		visible = {
-			OR = {
-				original_tag = PAN
-				original_tag = ECU
-				original_tag = COL
-				original_tag = VEN
-				original_tag = PRU
-			}
 			NOT = { has_global_flag = form_gran_colombia_flag }
 		}
 
@@ -1064,13 +1057,30 @@ form_austria_hungary_category = {
 		}
 
 		complete_effect = {
-			set_cosmetic_tag = HUN_EMPIRE
+			if = {
+				limit = {
+					NOT = {
+						original_tag = CZE
+					}
+				}
+				set_cosmetic_tag = HUN_EMPIRE
+				else = {
+					set_cosmetic_tag = CZE_great_moravia
+				}
+			}
+
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = gain_cores_on_the_highlighted_states_tt
+
 			hidden_effect = {
 				IF = {
 					limit = {
-						NOT = { tag = AUS }
+						NOT = {
+							tag = AUS 
+							CZE = {
+								has_cosmetic_tag = CZE_great_moravia
+							}
+						}
 					}
 					AUS = { set_cosmetic_tag = AUS_NOT_WHITE }
 				}
@@ -1511,6 +1521,10 @@ form_united_central_america_category = {
 			has_dlc = "Waking the Tiger"
 		}
 
+		visible = {
+			NOT = { has_global_flag = form_united_central_america_flag }
+		}
+
 		available = {
 			#is_subject = no
 			controls_state = 313
@@ -1518,18 +1532,6 @@ form_united_central_america_category = {
 			controls_state = 312
 			controls_state = 317
 			controls_state = 316
-		}
-
-		visible = {
-			OR = {
-				original_tag = GUA
-				original_tag = ELS
-				original_tag = HON
-				original_tag = NIC
-				original_tag = COS
-				original_tag = BLZ
-			}
-			NOT = { has_global_flag = form_united_central_america_flag }
 		}
 
 		complete_effect = {
@@ -1571,21 +1573,13 @@ form_united_central_america_category = {
 			has_dlc = "Waking the Tiger"
 		}
 
-		available = {
-			controls_state = 304
-		}
-
 		visible = {
-			OR = {
-				original_tag = GUA
-				original_tag = ELS
-				original_tag = HON
-				original_tag = NIC
-				original_tag = COS
-				original_tag = BLZ
-			}
 			has_global_flag = form_united_central_america_flag
 			NOT = { has_global_flag = integrated_panama_flag }
+		}
+
+		available = {
+			controls_state = 304
 		}
 
 		complete_effect = {
@@ -1617,21 +1611,13 @@ form_united_central_america_category = {
 			has_dlc = "Waking the Tiger"
 		}
 
-		available = {
-			controls_state = 474
-		}
-
 		visible = {
-			OR = {
-				original_tag = GUA
-				original_tag = ELS
-				original_tag = HON
-				original_tag = NIC
-				original_tag = COS
-				original_tag = BLZ
-			}
 			has_global_flag = form_united_central_america_flag
 			NOT = { has_global_flag = integrated_yucatan_flag }
+		}
+
+		available = {
+			controls_state = 474
 		}
 
 		complete_effect = {
@@ -1898,6 +1884,31 @@ form_ottoman_empire_category = {
 
 		icon = generic_form_nation
 
+		highlight_states = {
+			highlight_state_targets = {
+				state = 47
+				state = 185
+				state = 731
+				state = 184
+				state = 48
+				state = 801
+				state = 212
+				state = 211
+				state = 106
+				state = 970
+				state = 803
+				state = 802
+				state = 108
+				state = 105
+				state = 107
+				state = 44
+				state = 805
+				state = 934
+			}
+		}
+
+		on_map_mode = decision_view_only
+
 		allowed = {
 			original_tag = TUR
 			has_dlc = "Battle for the Bosporus"
@@ -1935,7 +1946,7 @@ form_ottoman_empire_category = {
 			custom_trigger_tooltip = {
 				tooltip = form_rumelia_yugoslavia_required_states_tt
 				controls_state = 106 
-				controls_state = 970
+				controls_state = 970 
 				controls_state = 803
 				controls_state = 802
 				controls_state = 108 
@@ -2008,6 +2019,18 @@ form_ottoman_empire_category = {
 
 		icon = generic_form_nation
 
+		highlight_states = {
+			highlight_state_targets = {
+				state = 186
+				state = 182
+				state = 187
+				state = 164
+				state = 183
+			}
+		}
+
+		on_map_mode = decision_view_only
+
 		allowed = {
 			original_tag = TUR
 			has_dlc = "Battle for the Bosporus"
@@ -2063,6 +2086,17 @@ form_ottoman_empire_category = {
 
 		icon = generic_form_nation
 
+		highlight_states = {
+			highlight_state_targets = {
+				state = 104
+				state = 804
+				state = 103
+				state = 163
+			}
+		}
+
+		on_map_mode = decision_view_only
+
 		allowed = {
 			original_tag = TUR
 			has_dlc = "Battle for the Bosporus"
@@ -2113,6 +2147,23 @@ form_ottoman_empire_category = {
 	ott_restore_the_vilayet_of_the_danube_and_moldova = { #Romania
 
 		icon = generic_form_nation
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 46
+				state = 971
+				state = 79
+				state = 81
+				state = 77
+				state = 766
+				state = 84
+				state = 76
+				state = 83
+				state = 82
+			}
+		}
+
+		on_map_mode = decision_view_only
 
 		allowed = {
 			original_tag = TUR
@@ -2178,6 +2229,17 @@ form_ottoman_empire_category = {
 
 		icon = generic_form_nation
 
+		highlight_states = {
+			highlight_state_targets = {
+				state = 677
+				state = 680
+				state = 554
+				state = 799
+			}
+		}
+
+		on_map_mode = decision_view_only
+
 		allowed = {
 			original_tag = TUR
 			has_dlc = "Battle for the Bosporus"
@@ -2217,7 +2279,7 @@ form_ottoman_empire_category = {
 
 		complete_effect = {
 			# French Syria
-			custom_effect_tooltip = form_ottoman_syria_coring_states_tt	#only Syria formable decision that doesn't and shouldn't core Lebanon, that's its own decision  
+			custom_effect_tooltip = form_ottoman_syria_coring_states_tt		#only Syria formable decision that doesn't and shouldn't core Lebanon, that's its own decision
 			hidden_effect = {
 				677 = { add_core_of = ROOT }
 				680 = { add_core_of = ROOT }
@@ -2241,6 +2303,16 @@ form_ottoman_empire_category = {
 	ott_restore_the_vilayet_of_beirut = { #Lebanon + Levant
 
 		icon = generic_form_nation
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 454
+				state = 455
+				state = 553
+			}
+		}
+
+		on_map_mode = decision_view_only
 
 		allowed = {
 			original_tag = TUR
@@ -2291,6 +2363,18 @@ form_ottoman_empire_category = {
 	ott_restore_the_vilayet_of_baghdad = { #Iraq
 
 		icon = generic_form_nation
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 676
+				state = 675
+				state = 291
+				state = 1010
+				state = 1011
+			}
+		}
+
+		on_map_mode = decision_view_only
 
 		allowed = {
 			original_tag = TUR
@@ -2354,6 +2438,29 @@ form_ottoman_empire_category = {
 
 		icon = generic_form_nation
 
+		highlight_states = {
+			highlight_state_targets = {
+				state = 656
+				state = 765
+				state = 658
+				state = 292
+				state = 857
+				state = 858
+				state = 854
+				state = 855
+				state = 856
+				state = 859
+				state = 678
+				state = 294
+				state = 1014
+				state = 1013
+				state = 1015
+				state = 1016
+			}
+		}
+
+		on_map_mode = decision_view_only
+
 		allowed = {
 			original_tag = TUR
 			has_dlc = "Battle for the Bosporus"
@@ -2382,6 +2489,7 @@ form_ottoman_empire_category = {
 			controls_state = 859
 			controls_state = 1014
 			controls_state = 1013
+			
 		}
 
 		visible = {
@@ -2403,10 +2511,6 @@ form_ottoman_empire_category = {
 			859 = { add_core_of = ROOT }
 			678 = { add_core_of = ROOT }
 			294 = { add_core_of = ROOT }
-			857 = { add_core_of = ROOT }
-			858 = { add_core_of = ROOT }
-			854 = { add_core_of = ROOT }
-			859 = { add_core_of = ROOT }
 			1014 = { add_core_of = ROOT }
 			1013 = { add_core_of = ROOT }
 			1015 = { add_core_of = ROOT }
@@ -2432,6 +2536,19 @@ form_ottoman_empire_category = {
 	ott_merge_the_eyalets_of_jeddah_habesh_and_yemen = { #Yemen + Hejaz
 
 		icon = generic_form_nation
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 679
+				state = 293
+				state = 659
+				state = 855
+				state = 856
+				state = 992
+			}
+		}
+
+		on_map_mode = decision_view_only
 
 		allowed = {
 			original_tag = TUR
@@ -2488,6 +2605,24 @@ form_ottoman_empire_category = {
 	ott_integrate_the_khedivate_of_egypt = { #Egypt
 
 		icon = generic_form_nation
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 446
+				state = 447
+				state = 453
+				state = 452
+				state = 456
+				state = 457
+				state = 552
+				state = 767
+				state = 551
+				state = 883
+				state = 907
+			}
+		}
+
+		on_map_mode = decision_view_only
 
 		allowed = {
 			original_tag = TUR
@@ -2555,6 +2690,20 @@ form_ottoman_empire_category = {
 
 		icon = generic_form_nation
 
+		highlight_states = {
+			highlight_state_targets = {
+				state = 448
+				state = 661
+				state = 449
+				state = 662
+				state = 450
+				state = 451
+				state = 663
+			}
+		}
+
+		on_map_mode = decision_view_only
+
 		allowed = {
 			original_tag = TUR
 			has_dlc = "Battle for the Bosporus"
@@ -2616,6 +2765,18 @@ form_ottoman_empire_category = {
 	ott_absorb_the_tunis_and_algerian_eyalets = { #Tunisia + Algeria
 
 		icon = generic_form_nation
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 458
+				state = 665
+				state = 459
+				state = 460
+				state = 513
+			}
+		}
+
+		on_map_mode = decision_view_only
 
 		allowed = {
 			original_tag = TUR
@@ -2771,6 +2932,10 @@ form_european_union_category = {
 					}
 					has_dlc = "Gotterdammerung"
 				}
+				AND = {
+					original_tag = CZE
+					has_dlc = "Peace For Our Time"
+				}
 			}
 			OR = {
 				has_dlc = "Waking the Tiger"
@@ -2779,6 +2944,9 @@ form_european_union_category = {
 		}
 
 		visible = {
+
+			is_major = yes
+
 			OR = { 
 				AND = {
 					OR = {
@@ -2829,9 +2997,13 @@ form_european_union_category = {
 					original_tag = GER
 					has_completed_focus = GER_european_confederation
 				}
+				AND = {
+					original_tag = CZE
+					has_completed_focus = CZE_bend_the_bars
+				}
 			}
 			NOT = { has_global_flag = form_european_union_flag }
-			is_major = yes
+			NOT = { has_global_flag = EU_formed_by_federation_flag }
 		}
 
 		available = {
@@ -2932,23 +3104,27 @@ form_european_union_category = {
 		}
 
 		complete_effect = {
-			if = {
+
+			IF = {
 				limit = {
 					NOT = { original_tag = ENG }
 				}
 				set_cosmetic_tag = EUR_UNIFIED
 			}
-			else = {
+			ELSE = {
 				set_cosmetic_tag = ENG_imperial_federation_unified #Europe-a-Nation
 			}
-			8 = { add_core_of = ROOT } #Luxembourg
+
+			8 = { add_core_of = ROOT } # Luxembourg
+
 			# Netherlands
 			custom_effect_tooltip = form_eu_netherlands_coring_states_tt 
 			hidden_effect = {
-				7 = { add_core_of = ROOT } #Holland
-				35 = { add_core_of = ROOT } #Brabant
-				36 = { add_core_of = ROOT } #Friesland
+				7 = { add_core_of = ROOT } # Holland
+				35 = { add_core_of = ROOT } # Brabant
+				36 = { add_core_of = ROOT } # Friesland
 			}
+
 			# Belgium
 			custom_effect_tooltip = form_eu_belgium_coring_states_tt
 			hidden_effect = {
@@ -2957,6 +3133,7 @@ form_european_union_category = {
 				977 = { add_core_of = ROOT } # Antwerp
 				980 = { add_core_of = ROOT } # Ardennes
 			}
+
 			# France
 			custom_effect_tooltip = form_eu_france_coring_states_tt
 			hidden_effect = {
@@ -2986,6 +3163,7 @@ form_european_union_category = {
 				31 = { add_core_of = ROOT } # Midi Pyrinees
 				806 = { add_core_of = ROOT } # Pyrinees-Atlantique
 			}
+
 			# Italy
 			custom_effect_tooltip = form_eu_italy_coring_states_tt
 			hidden_effect = {
@@ -3006,6 +3184,7 @@ form_european_union_category = {
 				850 = { add_core_of = ROOT } # Trentino
 				852 = { add_core_of = ROOT } # Istria
 			}
+
 			# Germany
 			custom_effect_tooltip = form_country_germany_coring_states_tt
 			hidden_effect = {
@@ -3042,6 +3221,7 @@ form_european_union_category = {
 				set_global_flag = form_european_union_flag
 				set_country_flag = form_european_union_flag
 			}
+
 		}
 
 		ai_will_do = {
@@ -4041,6 +4221,7 @@ form_european_union_category = {
 				state = 102 # North Slovenia
 				state = 853 # Ljubljana
 				state = 103 # Dalmatia
+				state = 163 # Zara
 				state = 109 # Croatia
 				state = 45 # Vojvodina
 				state = 764 # West Banat
@@ -4113,6 +4294,7 @@ form_european_union_category = {
 			controls_state = 102 # North Slovenia
 			controls_state = 853 # Ljubljana
 			controls_state = 103 # Dalmatia
+			controls_state = 163 # Zara
 			controls_state = 109 # Croatia
 			controls_state = 45 # Vojvodina
 			controls_state = 764 # West Banat
@@ -4163,6 +4345,7 @@ form_european_union_category = {
 							state = 102 # North Slovenia
 							state = 853 # Ljubljana
 							state = 103 # Dalmatia
+							state = 163 # Zara
 							state = 109 # Croatia
 							state = 45 # Vojvodina
 							state = 764 # West Banat
@@ -7406,8 +7589,13 @@ form_byzantine_empire_category = {
 		}
 
 		complete_effect = {
-			set_country_flag = GRE_byz_unified_flag
-			GRE_set_appropriate_cosmetic_tag = yes
+			effect_tooltip = {
+				set_cosmetic_tag = BYZ_UNIFIED
+			}
+			hidden_effect = {
+				set_country_flag = GRE_byz_unified_flag
+				GRE_set_appropriate_cosmetic_tag = yes
+			}
 			set_capital = { state = 797 }
 			797 = { add_core_of = ROOT }
 			hidden_effect = { 797 = { set_state_name = "Constantinople" } }
@@ -7991,8 +8179,16 @@ form_arabia_category = {
 				original_tag = FSA
 				# Imamate of Oman
 				original_tag = IMO
+				# Rif
+				original_tag = RIF
 			}
 			NOT = { has_global_flag = form_arabia_flag }
+			NOT = {
+				AND = {
+					original_tag = IRQ
+					has_completed_focus = IRQ_promote_kurdish_culture
+				}
+			}
 		}
 
 		highlight_states = { 
@@ -8045,7 +8241,14 @@ form_arabia_category = {
 
 		complete_effect = {
 
-			set_cosmetic_tag = ARA_UNIFIED
+			if = {
+				limit = {
+					NOT = { has_cosmetic_tag = IRQ_hashemite_arab_federation }
+					NOT = { has_cosmetic_tag = IRQ_hashemite_caliphate }
+					NOT = { has_cosmetic_tag = IRQ_united_arab_republic }
+				}
+				set_cosmetic_tag = ARA_UNIFIED
+			}
 			
 			# Saudi Arabia
 			custom_effect_tooltip = form_country_saudi_coring_states_tt
@@ -8084,6 +8287,7 @@ form_arabia_category = {
 		ai_will_do = {
 			base = 200
 		}
+
 	}
 
 	# Iraq + Kuwait
@@ -9607,6 +9811,7 @@ form_majapahit_empire_category = {
 }
 
 form_maphilindo_category = {
+
 	form_maphilindo = {
 		icon = generic_form_nation
 
@@ -11379,8 +11584,79 @@ form_hre_category = {
 					original_tag = AUS 
 					has_dlc = "Gotterdammerung"
 				}
+				AND = {
+					original_tag = CZE 
+					has_dlc = "Peace For Our Time"
+				}
 			}
 			
+		}
+
+		on_map_mode = decision_view_only
+
+		highlight_states = { 
+			highlight_state_targets = {
+				state = 51
+				state = 42
+				state = 56
+				state = 57
+				state = 55
+				state = 50
+				state = 978 #BADEN
+				state = 59
+				state = 58
+				state = 909 #New state of SCHLESWIG
+				state = 60
+				state = 54
+				state = 52
+				state = 53
+				state = 61
+				state = 64
+				state = 65
+				state = 62
+				state = 68
+				state = 66
+				state = 67
+				state = 63
+				state = 8
+				state = 28
+				state = 735
+				state = 69
+				state = 972
+				state = 9
+				state = 75
+				state = 74
+				state = 158
+				state = 159
+				state = 39
+				state = 850
+				state = 160
+				state = 161
+				state = 162
+				state = 736
+				state = 852
+				state = 102
+				state = 853
+				state = 3 #Swiss Plateau
+				state = 151 #Eastern Swiss Alps
+				state = 845 #Jura Mountains
+				state = 847 #Western Swiss Alps
+				state = 846 #Ticino
+				state = 848
+				state = 153
+				state = 152
+				state = 4
+				state = 975
+				state = 976
+				state = 848
+				state = 7
+				state = 35
+				state = 36
+				state = 6
+				state = 34
+				state = 977
+				state = 980
+			}
 		}
 
 		available = {
@@ -11432,6 +11708,7 @@ form_hre_category = {
 			controls_state = 736
 			controls_state = 852
 			controls_state = 102
+			controls_state = 853
 
 			# Switzerland
 			custom_trigger_tooltip = {
@@ -11450,6 +11727,8 @@ form_hre_category = {
 				controls_state = 153
 				controls_state = 152
 				controls_state = 4
+				controls_state = 975
+				controls_state = 976
 				controls_state = 848 #Vorarlberg
 			}
 
@@ -11474,6 +11753,13 @@ form_hre_category = {
 
 		visible = {
 			IF = {
+				limit = {
+					has_dlc = "Peace For Our Time"
+					original_tag = CZE
+				}
+				has_completed_focus = CZE_usurp_the_mantle
+			}
+			ELSE_IF = {
 				limit = {
 					has_dlc = "Gotterdammerung"
 				}
@@ -11535,6 +11821,7 @@ form_hre_category = {
 			850 = { add_core_of = ROOT } #Trentino
 			852 = { add_core_of = ROOT } #Istria
 			102 = { add_core_of = ROOT } #North Slovenia
+			853 = { add_core_of = ROOT } #Ljubljana
 
 			#Czechoslovakia, not all
 			69 = { add_core_of = ROOT } #Sudetenland
@@ -12524,9 +12811,7 @@ form_andalusia_category = {
 				tooltip = form_country_iraq_required_states_tt
 				controls_state = 676
 				controls_state = 675
-				controls_state = 1010
 				controls_state = 291
-				controls_state = 1011
 			}
 			# Saudi Arabia
 			custom_trigger_tooltip = {
@@ -12549,8 +12834,8 @@ form_andalusia_category = {
 				controls_state = 680
 				controls_state = 553
 				controls_state = 554
+				controls_state = 799
 			}
-			#Egypt
 			custom_trigger_tooltip = {
 				tooltip = form_country_egypt_required_states_tt
 				controls_state = 453
@@ -12561,19 +12846,24 @@ form_andalusia_category = {
 				controls_state = 452
 				controls_state = 447
 			}
+			controls_state = 679
 			controls_state = 293
-			controls_state = 659
-			controls_state = 992
 			controls_state = 294
-			controls_state = 1015
-			controls_state = 1016
 			controls_state = 454
 			controls_state = 455
 			controls_state = 656
 			controls_state = 658
-			controls_state = 1013
 			controls_state = 765
+			controls_state = 659
+			controls_state = 906
+			# New GOE States
+			controls_state = 1010
+			controls_state = 1011
+			controls_state = 992
 			controls_state = 1014
+			controls_state = 1013
+			controls_state = 1015
+			controls_state = 1016
 		}
 
 		visible = {
@@ -12633,9 +12923,6 @@ form_andalusia_category = {
 				457 = { add_core_of = ROOT }
 				452 = { add_core_of = ROOT }
 				447 = { add_core_of = ROOT }
-				767 = { add_core_of = ROOT }
-				551 = { add_core_of = ROOT }
-				883 = { add_core_of = ROOT }
 				set_global_flag = restored_umayyad_flag
 			}
 		}
@@ -12674,12 +12961,22 @@ form_andalusia_category = {
 				controls_state = 416
 				controls_state = 414
 				controls_state = 410
+				controls_state = 1000
+				controls_state = 1001
+				controls_state = 1002
+				controls_state = 1003
+				controls_state = 1004
 			}
 			# Afghanistan
 			custom_trigger_tooltip = {
 				tooltip = form_country_afghanistan_required_states_tt
 				controls_state = 415
 				controls_state = 267
+				controls_state = 1005
+				controls_state = 1006
+				controls_state = 1007
+				controls_state = 1008
+				controls_state = 1009
 			}
 			# Pakistan
 			custom_trigger_tooltip = {
@@ -12690,6 +12987,10 @@ form_andalusia_category = {
 				controls_state = 444
 				controls_state = 440
 				controls_state = 443
+				controls_state = 441
+				controls_state = 987
+				controls_state = 988
+				controls_state = 1012
 			}
 			
 		}
@@ -12717,12 +13018,22 @@ form_andalusia_category = {
 				416 = { add_core_of = ROOT }
 				414 = { add_core_of = ROOT }
 				410 = { add_core_of = ROOT }
+				1000 = { add_core_of = ROOT }
+				1001 = { add_core_of = ROOT }
+				1002 = { add_core_of = ROOT }
+				1003 = { add_core_of = ROOT }
+				1004 = { add_core_of = ROOT }
 			}
 			# Afghanistan
 			custom_effect_tooltip = form_country_afghanistan_coring_states_tt
 			hidden_effect = {
 				415 = { add_core_of = ROOT }
 				267 = { add_core_of = ROOT }
+				1005 = { add_core_of = ROOT }
+				1006 = { add_core_of = ROOT }
+				1007 = { add_core_of = ROOT }
+				1008 = { add_core_of = ROOT }
+				1009 = { add_core_of = ROOT }
 			}
 			# Pakistan
 			custom_effect_tooltip = form_country_pakistan_coring_states_tt
@@ -12734,6 +13045,9 @@ form_andalusia_category = {
 				440 = { add_core_of = ROOT }
 				441 = { add_core_of = ROOT }
 				443 = { add_core_of = ROOT }
+				987 = { add_core_of = ROOT }
+				988 = { add_core_of = ROOT }
+				1012 = { add_core_of = ROOT }
 			}
 			hidden_effect = { set_global_flag = restored_rashid_flag }
 		}
@@ -12929,17 +13243,60 @@ form_polynesia_category = {
 
 		icon = generic_form_nation
 
+		on_map_mode = decision_view_only
+
+		highlight_states = { 
+			highlight_state_targets = {
+				state = 284 
+				state = 1079
+				state = 524 
+				state = 629 
+				state = 630 
+				state = 631 
+				state = 632 
+				state = 633 
+				state = 634 
+				state = 1070
+				state = 635 
+				state = 636 
+				state = 638 
+				state = 639 
+				state = 641 
+				state = 642 
+				state = 643 
+				state = 645 
+				state = 646 
+				state = 647 
+				state = 648 
+				state = 684 
+				state = 723 
+				state = 1080
+				state = 1081
+				state = 725 
+				state = 726 
+				state = 727 
+				state = 734 
+				state = 270 
+				state = 948 
+				state = 1071
+				state = 1072
+			}
+		}
+
 		allowed = {
 			OR = {
-				original_tag = HAW
-				original_tag = TAH
-				original_tag = GUM
-				original_tag = FSM
-				original_tag = SAM
-				original_tag = SOL
-				original_tag = FIJ
-				original_tag = NZL
-				original_tag = RAP
+				original_tag = HAW # Hawaii 
+				original_tag = TAH # Tahiti
+				original_tag = GUM # Mariana Federation 
+				original_tag = FSM # Micronesia 
+				original_tag = SAM # Samoa 
+				original_tag = SOL # Solomon Islands 
+				original_tag = FIJ # Melanesia 
+				original_tag = NZL # New Zeeland 
+				original_tag = RAP # Rapa Nui 
+				original_tag = PLU # Palau 
+				original_tag = VAN # Vanuatu 
+				original_tag = BOU # Bougainville 
 				original_tag = INS
 			}
 		}
@@ -12962,15 +13319,18 @@ form_polynesia_category = {
 
 		visible = {
 			OR = {
-				original_tag = HAW
-				original_tag = TAH
-				original_tag = GUM
-				original_tag = FSM
-				original_tag = SAM
-				original_tag = SOL
-				original_tag = FIJ
-				original_tag = NZL
-				original_tag = RAP
+				original_tag = HAW # Hawaii 
+				original_tag = TAH # Tahiti
+				original_tag = GUM # Mariana Federation 
+				original_tag = FSM # Micronesia 
+				original_tag = SAM # Samoa 
+				original_tag = SOL # Solomon Islands 
+				original_tag = FIJ # Melanesia 
+				original_tag = NZL # New Zeeland 
+				original_tag = RAP # Rapa Nui 
+				original_tag = PLU # Palau 
+				original_tag = VAN # Vanuatu 
+				original_tag = BOU # Bougainville 
 				AND = {
 					original_tag = INS
 					is_subject = no
@@ -13001,6 +13361,7 @@ form_polynesia_category = {
 			custom_effect_tooltip = form_country_polynesia_coring_states_tt
 			hidden_effect = {
 				284 = { add_core_of = ROOT }
+				1079 = { add_core_of = ROOT }
 				524 = { add_core_of = ROOT } #Taiwan
 				629 = { add_core_of = ROOT }
 				630 = { add_core_of = ROOT }
@@ -13008,6 +13369,7 @@ form_polynesia_category = {
 				632 = { add_core_of = ROOT }
 				633 = { add_core_of = ROOT }
 				634 = { add_core_of = ROOT }
+				1070 = { add_core_of = ROOT }
 				635 = { add_core_of = ROOT }
 				636 = { add_core_of = ROOT }
 				638 = { add_core_of = ROOT }
@@ -13021,12 +13383,16 @@ form_polynesia_category = {
 				648 = { add_core_of = ROOT }
 				684 = { add_core_of = ROOT }
 				723 = { add_core_of = ROOT }
+				1080 = { add_core_of = ROOT }
+				1081 = { add_core_of = ROOT }
 				725 = { add_core_of = ROOT }
 				726 = { add_core_of = ROOT }
 				727 = { add_core_of = ROOT }
 				734 = { add_core_of = ROOT }
 				270 = { add_core_of = ROOT } # Pitcairn
 				948 = { add_core_of = ROOT } # Easter Island
+				1071 = { add_core_of = ROOT } # Vanuatu 
+				1072 = { add_core_of = ROOT } # American Samoa 
 			}
 		}
 
@@ -13063,18 +13429,23 @@ form_polynesia_category = {
 					is_in_faction_with = ROOT
 					NOT = {
 						OR = {
-							original_tag = HAW
-							original_tag = TAH
-							original_tag = GUM
-							original_tag = FSM
-							original_tag = SAM
-							original_tag = SOL
-							original_tag = FIJ
-							original_tag = NZL
+							original_tag = HAW # Hawaii 
+							original_tag = TAH # Tahiti
+							original_tag = GUM # Mariana Federation 
+							original_tag = FSM # Micronesia 
+							original_tag = SAM # Samoa 
+							original_tag = SOL # Solomon Islands 
+							original_tag = FIJ # Melanesia 
+							original_tag = NZL # New Zeeland 
+							original_tag = RAP # Rapa Nui 
+							original_tag = PLU # Palau 
+							original_tag = VAN # Vanuatu 
+							original_tag = BOU # Bougainville 
 						}
 					}
 					OR = {
 						controls_state = 284
+						controls_state = 1079
 						controls_state = 629
 						controls_state = 630
 						controls_state = 631
@@ -13093,11 +13464,16 @@ form_polynesia_category = {
 						controls_state = 647
 						controls_state = 648
 						controls_state = 684
-						controls_state = 723
+						controls_state = 723 # Canterbury
+						controls_state = 1080 # Marlborough
+						controls_state = 1081 # Otago
 						controls_state = 725
 						controls_state = 726
 						controls_state = 727
 						controls_state = 734
+						controls_state = 1071
+						controls_state = 1072
+						controls_state = 1070
 					}
 					NOT = { has_country_flag = has_been_asked_for_islands_flag }
 				}
@@ -13115,18 +13491,23 @@ form_polynesia_category = {
 					is_in_faction_with = ROOT
 					NOT = {
 						OR = {
-							original_tag = HAW
-							original_tag = TAH
-							original_tag = GUM
-							original_tag = FSM
-							original_tag = SAM
-							original_tag = SOL
-							original_tag = FIJ
-							original_tag = NZL
+							original_tag = HAW # Hawaii 
+							original_tag = TAH # Tahiti
+							original_tag = GUM # Mariana Federation 
+							original_tag = FSM # Micronesia 
+							original_tag = SAM # Samoa 
+							original_tag = SOL # Solomon Islands 
+							original_tag = FIJ # Melanesia 
+							original_tag = NZL # New Zeeland 
+							original_tag = RAP # Rapa Nui 
+							original_tag = PLU # Palau 
+							original_tag = VAN # Vanuatu 
+							original_tag = BOU # Bougainville 
 						}
 					}
 					OR = {
 						controls_state = 284
+						controls_state = 1079
 						controls_state = 629
 						controls_state = 630
 						controls_state = 631
@@ -13145,11 +13526,16 @@ form_polynesia_category = {
 						controls_state = 647
 						controls_state = 648
 						controls_state = 684
-						controls_state = 723
+						controls_state = 723 # Canterbury
+						controls_state = 1080 # Marlborough
+						controls_state = 1081 # Otago
 						controls_state = 725
 						controls_state = 726
 						controls_state = 727
 						controls_state = 734
+						controls_state = 1071
+						controls_state = 1072
+						controls_state = 1070
 					}
 					NOT = { has_country_flag = has_been_asked_for_islands_flag }
 				}
@@ -13163,18 +13549,24 @@ form_polynesia_category = {
 					is_in_faction_with = ROOT
 					NOT = {
 						OR = {
-							original_tag = HAW
-							original_tag = TAH
-							original_tag = GUM
-							original_tag = FSM
-							original_tag = SAM
-							original_tag = SOL
-							original_tag = FIJ
-							original_tag = NZL
+							original_tag = HAW # Hawaii 
+							original_tag = TAH # Tahiti
+							original_tag = GUM # Mariana Federation 
+							original_tag = FSM # Micronesia 
+							original_tag = SAM # Samoa 
+							original_tag = SOL # Solomon Islands 
+							original_tag = FIJ # Melanesia 
+							original_tag = NZL # New Zeeland 
+							original_tag = RAP # Rapa Nui 
+							original_tag = PLU # Palau 
+							original_tag = VAN # Vanuatu 
+							original_tag = BOU # Bougainville 
+							original_tag = MAD # Madagascar 
 						}
 					}
 					OR = {
 						controls_state = 284
+						controls_state = 1079
 						controls_state = 629
 						controls_state = 630
 						controls_state = 631
@@ -13193,11 +13585,16 @@ form_polynesia_category = {
 						controls_state = 647
 						controls_state = 648
 						controls_state = 684
-						controls_state = 723
+						controls_state = 723 # Canterbury
+						controls_state = 1080 # Marlborough
+						controls_state = 1081 # Otago
 						controls_state = 725
 						controls_state = 726
 						controls_state = 727
 						controls_state = 734
+						controls_state = 1071
+						controls_state = 1072
+						controls_state = 1070
 					}
 					hidden_trigger = { NOT = { has_country_flag = has_been_asked_for_islands_flag } }
 				}
@@ -13652,12 +14049,22 @@ form_macedonian_empire_category = {
 				controls_state = 416
 				controls_state = 414
 				controls_state = 410
+				controls_state = 1000
+				controls_state = 1001
+				controls_state = 1002
+				controls_state = 1003
+				controls_state = 1004
 			}
 			# Afghanistan
 			custom_trigger_tooltip = {
 				tooltip = form_country_afghanistan_required_states_tt
 				controls_state = 415
 				controls_state = 267
+				controls_state = 1005
+				controls_state = 1006
+				controls_state = 1007
+				controls_state = 1008
+				controls_state = 1009
 			}
 			# Central Asia
 			custom_trigger_tooltip = {
@@ -13672,6 +14079,8 @@ form_macedonian_empire_category = {
 				controls_state = 676
 				controls_state = 675
 				controls_state = 291
+				controls_state = 1010
+				controls_state = 1011
 			}
 			# Turkey
 			custom_trigger_tooltip = {
@@ -13751,7 +14160,7 @@ form_macedonian_empire_category = {
 				AND = {
 					has_completed_focus = GRE_protectors_of_the_mediterranean
 					has_country_leader = {
-						name = "George II"
+						character = GRE_king_george_ii
 						ruling_only = yes
 					}
 				}
@@ -13777,12 +14186,22 @@ form_macedonian_empire_category = {
 				416 = { add_core_of = ROOT }
 				414 = { add_core_of = ROOT }
 				410 = { add_core_of = ROOT }
+				1000 = { add_core_of = ROOT }
+				1001 = { add_core_of = ROOT }
+				1002 = { add_core_of = ROOT }
+				1003 = { add_core_of = ROOT }
+				1004 = { add_core_of = ROOT }
 			}
 			# Afghanistan
 			custom_effect_tooltip = form_country_afghanistan_coring_states_tt
 			hidden_effect = {
 				415 = { add_core_of = ROOT }
 				267 = { add_core_of = ROOT }
+				1005 = { add_core_of = ROOT }
+				1006 = { add_core_of = ROOT }
+				1007 = { add_core_of = ROOT }
+				1008 = { add_core_of = ROOT }
+				1009 = { add_core_of = ROOT }
 			}
 			# Iraq
 			custom_effect_tooltip = form_country_iraq_coring_states_tt
@@ -13790,6 +14209,8 @@ form_macedonian_empire_category = {
 				676 = { add_core_of = ROOT }
 				675 = { add_core_of = ROOT }
 				291 = { add_core_of = ROOT }
+				1010 = { add_core_of = ROOT }
+				1011 = { add_core_of = ROOT }
 			}
 			# Turkey
 			custom_effect_tooltip = form_country_turkey_coring_states_tt
@@ -13815,6 +14236,7 @@ form_macedonian_empire_category = {
 				797 = { add_core_of = ROOT }
 				798 = { add_core_of = ROOT }
 				800 = { add_core_of = ROOT }
+				799 = { add_core_of = ROOT }
 			}
 			# France
 			custom_effect_tooltip = form_persia_france_coring_states_tt
@@ -13847,12 +14269,12 @@ form_macedonian_empire_category = {
 				656 = { add_core_of = ROOT }
 				118 = { add_core_of = ROOT }
 				907 = { add_core_of = ROOT }
+				552 = { add_core_of = ROOT }
 			}
 			# Cyprus
 			183 = { add_core_of = ROOT }
 			# Macedonia
 			106 = { add_core_of = ROOT }
-			970 = { add_core_of = ROOT }
 			803 = { add_core_of = ROOT }
 			# Bulgaria
 			48 = { add_core_of = ROOT }
@@ -13864,6 +14286,9 @@ form_macedonian_empire_category = {
 			44 = { add_core_of = ROOT }
 			934 = { add_core_of = ROOT }
 			105 = { add_core_of = ROOT }
+			970 = { add_core_of = ROOT }
+			77 = { add_core_of = ROOT }
+			971 = { add_core_of = ROOT }
 			# Central Asia
 			742 = { add_core_of = ROOT }
 			405 = { add_core_of = ROOT }
@@ -13876,6 +14301,9 @@ form_macedonian_empire_category = {
 			445 = { add_core_of = ROOT }
 			443 = { add_core_of = ROOT }
 			444 = { add_core_of = ROOT }
+			987 = { add_core_of = ROOT }
+			988 = { add_core_of = ROOT }
+			1012 = { add_core_of = ROOT }
 			hidden_effect = {
 				set_global_flag = form_macedonian_empire_flag
 			}
@@ -13898,8 +14326,30 @@ form_turan_category = {
 		icon = generic_form_nation
 
 		allowed = {
-			original_tag = TUR
-			has_dlc = "Battle for the Bosporus"
+			OR = {
+				AND = {
+					original_tag = TUR
+					has_dlc = "Battle for the Bosporus"
+				}
+				AND = {
+					original_tag = AFG
+					has_dlc = "Graveyard of Empires"
+				}
+			}
+		}
+
+		visible = {
+			OR = {
+				AND = {
+					original_tag = TUR
+					has_completed_focus = TUR_turanist_ambition
+				}
+				AND = {
+					original_tag = AFG
+					has_completed_focus = AFG_a_turanian_empire
+				}
+			}
+			NOT = { has_global_flag = form_turan_flag }
 		}
 
 		available = {
@@ -14041,133 +14491,205 @@ form_turan_category = {
 			}
 		}
 
-		visible = {
-			original_tag = TUR
-			has_completed_focus = TUR_turanist_ambition
-			NOT = { has_global_flag = form_turan_flag }
-		}
-
 		complete_effect = {
 			set_country_flag = TUR_trn_flag
-			TUR_set_appropriate_cosmetic_tag = yes
+			IF = {
+				limit = {
+					original_tag = TUR
+				}
+				TUR_set_appropriate_cosmetic_tag = yes
+			}
+			ELSE = {
+				IF = {
+					limit = { has_government = communism }
+					set_cosmetic_tag = TRN_communism
+				}
+				ELSE_IF = {
+					limit = { has_government = democratic }
+					set_cosmetic_tag = TRN_democratic
+				}
+				ELSE_IF = {
+					limit = { has_government = fascism }
+					set_cosmetic_tag = TRN_fascism
+				}
+				ELSE = {
+					set_cosmetic_tag = TRN_neutrality
+				}
+			}
 			hidden_effect = {
 				news_event = { id = bftb_news.209 hours = 6 }
 				#TURKEY
-				797 = { add_core_of = TUR }
-				341 = { add_core_of = TUR }
-				340 = { add_core_of = TUR }
-				339 = { add_core_of = TUR }
-				342 = { add_core_of = TUR }
-				343 = { add_core_of = TUR }
-				347 = { add_core_of = TUR }
-				49 = { add_core_of = TUR }
-				798 = { add_core_of = TUR }
-				346 = { add_core_of = TUR }
-				345 = { add_core_of = TUR }
-				356 = { add_core_of = TUR }
-				348 = { add_core_of = TUR }
-				344 = { add_core_of = TUR }
-				355 = { add_core_of = TUR }
-				349 = { add_core_of = TUR }
-				350 = { add_core_of = TUR }
-				354 = { add_core_of = TUR }
-				353 = { add_core_of = TUR }
-				352 = { add_core_of = TUR }
-				800 = { add_core_of = TUR }
-				799 = { add_core_of = TUR }
+				797 = { add_core_of = ROOT }
+				341 = { add_core_of = ROOT }
+				340 = { add_core_of = ROOT }
+				339 = { add_core_of = ROOT }
+				342 = { add_core_of = ROOT }
+				343 = { add_core_of = ROOT }
+				347 = { add_core_of = ROOT }
+				49 = { add_core_of = ROOT }
+				798 = { add_core_of = ROOT }
+				346 = { add_core_of = ROOT }
+				345 = { add_core_of = ROOT }
+				356 = { add_core_of = ROOT }
+				348 = { add_core_of = ROOT }
+				344 = { add_core_of = ROOT }
+				355 = { add_core_of = ROOT }
+				349 = { add_core_of = ROOT }
+				350 = { add_core_of = ROOT }
+				354 = { add_core_of = ROOT }
+				353 = { add_core_of = ROOT }
+				352 = { add_core_of = ROOT }
+				800 = { add_core_of = ROOT }
+				799 = { add_core_of = ROOT }
 				#SYRIA
-				677 = { add_core_of = TUR }
-				680 = { add_core_of = TUR }
+				677 = { add_core_of = ROOT }
+				680 = { add_core_of = ROOT }
 				#IRAQ
-				676 = { add_core_of = TUR }
-				291 = { add_core_of = TUR }
+				676 = { add_core_of = ROOT }
+				291 = { add_core_of = ROOT }
 				#PERSIA
-				421 = { add_core_of = TUR }
-				419 = { add_core_of = TUR }
-				420 = { add_core_of = TUR }
-				417 = { add_core_of = TUR }
-				413 = { add_core_of = TUR }
-				266 = { add_core_of = TUR }
-				416 = { add_core_of = TUR }
-				1000 = { add_core_of = TUR }
-				1001 = { add_core_of = TUR }
-				1004 = { add_core_of = TUR }
+				421 = { add_core_of = ROOT }
+				419 = { add_core_of = ROOT }
+				420 = { add_core_of = ROOT }
+				417 = { add_core_of = ROOT }
+				413 = { add_core_of = ROOT }
+				266 = { add_core_of = ROOT }
+				416 = { add_core_of = ROOT }
+				1000 = { add_core_of = ROOT }
+				1001 = { add_core_of = ROOT }
+				1004 = { add_core_of = ROOT }
 				#AZERBAIJAN
-				229 = { add_core_of = TUR }
+				229 = { add_core_of = ROOT }
 				#KUBAN REGION + CRIMEA
-				233 = { add_core_of = TUR }
-				232 = { add_core_of = TUR }
-				235 = { add_core_of = TUR }
-				234 = { add_core_of = TUR }
-				237 = { add_core_of = TUR }
-				238 = { add_core_of = TUR }
-				236 = { add_core_of = TUR }
-				407 = { add_core_of = TUR }
-				406 = { add_core_of = TUR }
-				218 = { add_core_of = TUR }
-				227 = { add_core_of = TUR }
-				228 = { add_core_of = TUR }
-				200 = { add_core_of = TUR }
-				196 = { add_core_of = TUR }
-				137 = { add_core_of = TUR }
-				821 = { add_core_of = TUR }
-				826 = { add_core_of = TUR }
-				827 = { add_core_of = TUR }
-				828 = { add_core_of = TUR }
+				233 = { add_core_of = ROOT }
+				232 = { add_core_of = ROOT }
+				235 = { add_core_of = ROOT }
+				234 = { add_core_of = ROOT }
+				237 = { add_core_of = ROOT }
+				238 = { add_core_of = ROOT }
+				236 = { add_core_of = ROOT }
+				407 = { add_core_of = ROOT }
+				406 = { add_core_of = ROOT }
+				218 = { add_core_of = ROOT }
+				227 = { add_core_of = ROOT }
+				228 = { add_core_of = ROOT }
+				200 = { add_core_of = ROOT }
+				196 = { add_core_of = ROOT }
+				137 = { add_core_of = ROOT }
+				821 = { add_core_of = ROOT }
+				826 = { add_core_of = ROOT }
+				827 = { add_core_of = ROOT }
+				828 = { add_core_of = ROOT }
 				#URALS + CENTRAL ASIA
-				582 = { add_core_of = TUR }
-				402 = { add_core_of = TUR }
-				583 = { add_core_of = TUR }
-				587 = { add_core_of = TUR }
-				585 = { add_core_of = TUR }
-				584 = { add_core_of = TUR }
-				405 = { add_core_of = TUR }
-				404 = { add_core_of = TUR }
-				586 = { add_core_of = TUR }
-				732 = { add_core_of = TUR }
-				742 = { add_core_of = TUR }
-				589 = { add_core_of = TUR }
-				588 = { add_core_of = TUR }
-				590 = { add_core_of = TUR }
-				830 = { add_core_of = TUR }
-				823 = { add_core_of = TUR }
-				831 = { add_core_of = TUR }
-				832 = { add_core_of = TUR }
-				881 = { add_core_of = TUR }
-				882 = { add_core_of = TUR }
-				651 = { add_core_of = TUR }
-				249 = { add_core_of = TUR }
-				256 = { add_core_of = TUR }
-				1007 = { add_core_of = TUR }
-				571 = { add_core_of = TUR }
-				570 = { add_core_of = TUR }
+				582 = { add_core_of = ROOT }
+				402 = { add_core_of = ROOT }
+				583 = { add_core_of = ROOT }
+				587 = { add_core_of = ROOT }
+				585 = { add_core_of = ROOT }
+				584 = { add_core_of = ROOT }
+				405 = { add_core_of = ROOT }
+				404 = { add_core_of = ROOT }
+				586 = { add_core_of = ROOT }
+				732 = { add_core_of = ROOT }
+				742 = { add_core_of = ROOT }
+				589 = { add_core_of = ROOT }
+				588 = { add_core_of = ROOT }
+				590 = { add_core_of = ROOT }
+				830 = { add_core_of = ROOT }
+				823 = { add_core_of = ROOT }
+				831 = { add_core_of = ROOT }
+				832 = { add_core_of = ROOT }
+				881 = { add_core_of = ROOT }
+				882 = { add_core_of = ROOT }
+				651 = { add_core_of = ROOT }
+				249 = { add_core_of = ROOT }
+				256 = { add_core_of = ROOT }
+				1007 = { add_core_of = ROOT }
+				571 = { add_core_of = ROOT }
+				570 = { add_core_of = ROOT }
 				#SIBERIA
-				654 = { add_core_of = TUR }
-				40 = { add_core_of = TUR }
-				569 = { add_core_of = TUR }
-				568 = { add_core_of = TUR }
-				329 = { add_core_of = TUR }
-				567 = { add_core_of = TUR }
-				566 = { add_core_of = TUR }
-				564 = { add_core_of = TUR }
-				563 = { add_core_of = TUR }
-				565 = { add_core_of = TUR }
-				561 = { add_core_of = TUR }
-				574 = { add_core_of = TUR }
-				575 = { add_core_of = TUR }
-				576 = { add_core_of = TUR }
-				562 = { add_core_of = TUR }
-				874 = { add_core_of = TUR }
-				644 = { add_core_of = TUR }
-				876 = { add_core_of = TUR }
-				877 = { add_core_of = TUR }
-				637 = { add_core_of = TUR }
-				822 = { add_core_of = TUR }
-				875 = { add_core_of = TUR }
-				878 = { add_core_of = TUR }
+				654 = { add_core_of = ROOT }
+				40 = { add_core_of = ROOT }
+				569 = { add_core_of = ROOT }
+				568 = { add_core_of = ROOT }
+				329 = { add_core_of = ROOT }
+				567 = { add_core_of = ROOT }
+				566 = { add_core_of = ROOT }
+				564 = { add_core_of = ROOT }
+				563 = { add_core_of = ROOT }
+				565 = { add_core_of = ROOT }
+				561 = { add_core_of = ROOT }
+				574 = { add_core_of = ROOT }
+				575 = { add_core_of = ROOT }
+				576 = { add_core_of = ROOT }
+				562 = { add_core_of = ROOT }
+				874 = { add_core_of = ROOT }
+				644 = { add_core_of = ROOT }
+				876 = { add_core_of = ROOT }
+				877 = { add_core_of = ROOT }
+				637 = { add_core_of = ROOT }
+				822 = { add_core_of = ROOT }
+				875 = { add_core_of = ROOT }
+				878 = { add_core_of = ROOT }
+				578 = { add_core_of = ROOT }
 				set_global_flag = form_turan_flag
 			}
 		}
+
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+
+	TUR_appoint_nihal_atziz_as_president = {
+
+		icon = GFX_decision_generic_political_address
+
+		allowed = {
+			original_tag = TUR
+			has_dlc = "Battle for the Bosporus"
+		}
+
+		available = {
+			is_subject = no
+			AND = {
+				has_government = fascism
+				has_completed_focus = TUR_turanist_ambition
+				has_idea = TUR_nihal_atsiz
+			}
+		}
+
+		visible = {
+			has_completed_focus = TUR_turanist_ambition
+		}
+
+		fire_only_once = yes
+
+		complete_effect = {
+
+			remove_ideas = TUR_nihal_atsiz
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			add_country_leader_role = {
+				character = TUR_nihal_atsiz
+				country_leader = {
+					expire = "1975.1.1"
+					ideology = gen_nazism
+					traits = {
+						grey_wolf_trait
+					}
+				}
+				promote_leader = yes
+			}
+
+		}
+
+		priority = 95
 
 		ai_will_do = {
 			factor = 200
@@ -14196,6 +14718,8 @@ form_turan_category = {
 			controls_state = 974
 			controls_state = 154
 			controls_state = 664
+			controls_state = 974
+			controls_state = 973
 			# Romania + Banat
 			controls_state = 76
 			controls_state = 84
@@ -14219,6 +14743,8 @@ form_turan_category = {
 			974 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			154 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			664 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
+			974 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
+			973 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			# Romania
 			76 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			84 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
@@ -14367,9 +14893,11 @@ form_turan_category = {
 			controls_state = 928 #KYME
 			controls_state = 929 #OULU
 			controls_state = 930 #MIKKELI
+
 			controls_state = 213 #MURMANSK
 			controls_state = 215 #ONEGA
 			controls_state = 216 #OLONETS
+			controls_state = 145
 			# Estonia
 			controls_state = 13
 			controls_state = 191
@@ -14397,6 +14925,9 @@ form_turan_category = {
 			928 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			929 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			930 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
+			722 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
+			145 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
+
 			213 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			215 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
 			216 = { add_dynamic_modifier = { modifier = turanist_assimilation } }
@@ -14431,19 +14962,39 @@ form_turkestan_category = {
 				original_tag = KAZ # Kazakhstan
 				original_tag = UZB # Uzbekistan
 				original_tag = KYR # Kyrgyzstan
-				original_tag = TAJ # Tajikistan
 				original_tag = TMS # Turkmenistan
 				original_tag = SIK # Sinkiang
 				original_tag = BUK # Bukhara
 				original_tag = KHI # Khiva
 				original_tag = KKP # Karakalpakstan
 				original_tag = KUM # Kumul Khanate
+				original_tag = AFG # Afghanistan, only if they've doen a specific focus 
 			}
 		}
 
 		on_map_mode = decision_view_only
 
-		highlight_states = { 
+		visible = {
+			OR = {
+				original_tag = TAN # Tannu Tuva
+				original_tag = KAZ # Kazakhstan
+				original_tag = UZB # Uzbekistan
+				original_tag = KYR # Kyrgyzstan
+				original_tag = TMS # Turkmenistan
+				original_tag = SIK # Sinkiang
+				original_tag = BUK # Bukhara
+				original_tag = KHI # Khiva
+				original_tag = KKP # Karakalpakstan
+				original_tag = KUM # Kumul Khanate
+				AND = {
+					original_tag = AFG
+					has_completed_focus = AFG_turanist_abitions
+				}
+			}
+			NOT = { has_global_flag = form_turkestan_flag }
+		}
+
+		highlight_states = {
 			highlight_state_targets = {
 				state = 402
 				state = 404
@@ -14462,10 +15013,10 @@ form_turkestan_category = {
 				state = 831
 				state = 823
 				state = 830
-				state = 732 
-				state = 742 
-				state = 584 
-				state = 832 
+				state = 732
+				state = 742
+				state = 584
+				state = 832
 				state = 881
 				state = 882
 			}
@@ -14503,25 +15054,15 @@ form_turkestan_category = {
 			controls_state = 882
 		}
 
-		visible = {
-			OR = {
-				original_tag = TAN # Tannu Tuva
-				original_tag = KAZ # Kazakhstan
-				original_tag = UZB # Uzbekistan
-				original_tag = KYR # Kyrgyzstan
-				original_tag = TAJ # Tajikistan
-				original_tag = TMS # Turkmenistan
-				original_tag = SIK # Sinkiang
-				original_tag = BUK # Bukhara
-				original_tag = KHI # Khiva
-				original_tag = KKP # Karakalpakstan
-				original_tag = KUM # Kumul Khanate 
-			}
-			NOT = { has_global_flag = form_turkestan_flag }
-		}
-
 		complete_effect = {
-			set_cosmetic_tag = turkestan_united
+			IF = {
+				limit = {
+					NOT = {
+						original_tag = AFG # They keep their second empire tag 
+					}
+				}
+				set_cosmetic_tag = turkestan_united
+			}
 			
 			# Kazakhstan
 			custom_effect_tooltip = form_country_kazakhstan_coring_states_tt
@@ -14578,6 +15119,7 @@ form_turkestan_category = {
 				619 = { add_core_of = ROOT }
 				759 = { add_core_of = ROOT }
 				760 = { add_core_of = ROOT }
+				1042 = { add_core_of = ROOT }
 			}
 			
 			add_ideas = soldiers_of_the_steppe
@@ -14585,6 +15127,138 @@ form_turkestan_category = {
 			hidden_effect = {
 				news_event = { id = nsb_news.3 hours = 6 }
 				set_global_flag = form_turkestan_flag
+			}
+		}
+
+		ai_will_do = {
+			base = 200
+		}
+	}
+}
+
+reform_the_samanid_empire_category = {
+	
+	form_the_samanid_empire = {
+
+		icon = generic_form_nation
+
+		allowed = {
+			original_tag = TAJ # Tajikistan 
+		}
+
+		on_map_mode = decision_view_only
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 1005 
+				state = 742 
+				state = 405 
+				state = 830 
+				state = 585
+				state = 823 
+				state = 831 
+				state = 832
+				state = 584
+				state = 1007 
+				state = 415
+				state = 267
+				state = 1006
+				state = 1009 
+				state = 1008 
+				state = 988
+				state = 444
+				state = 1012
+				state = 732 
+				state = 404 
+				state = 1004
+				state = 416
+				state = 1003
+				state = 410 
+				state = 414
+				state = 418
+				state = 266
+				state = 1002
+				state = 411
+			}
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = has_control_over_all_highlighted_states_tt
+				controls_state = 1005 
+				controls_state = 742 
+				controls_state = 405 
+				controls_state = 830 
+				controls_state = 585
+				controls_state = 823 
+				controls_state = 831 
+				controls_state = 832
+				controls_state = 584
+				controls_state = 1007 
+				controls_state = 415
+				controls_state = 267
+				controls_state = 1006
+				controls_state = 1009 
+				controls_state = 1008 
+				controls_state = 988
+				controls_state = 444
+				controls_state = 1012
+				controls_state = 732 
+				controls_state = 404 
+				controls_state = 1004
+				controls_state = 416
+				controls_state = 1003
+				controls_state = 410 
+				controls_state = 414
+				controls_state = 418
+				controls_state = 266
+				controls_state = 1002
+				controls_state = 411
+			}
+		}
+
+		visible = {
+			original_tag = TAJ # Tajikistan 
+			NOT = { has_global_flag = formed_samanid_empire_flag }
+		}
+
+		complete_effect = {
+			set_cosmetic_tag = samanid_empire_tag 
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			1005 = { add_core_of = ROOT }
+			742 = { add_core_of = ROOT }
+			405 = { add_core_of = ROOT }
+			830 = { add_core_of = ROOT }
+			585 = { add_core_of = ROOT }
+			823 = { add_core_of = ROOT }
+			831 = { add_core_of = ROOT }
+			832 = { add_core_of = ROOT }
+			584 = { add_core_of = ROOT }
+			1007 = { add_core_of = ROOT }
+			415 = { add_core_of = ROOT }
+			267 = { add_core_of = ROOT }
+			1006 = { add_core_of = ROOT }
+			1009 = { add_core_of = ROOT }
+			1008 = { add_core_of = ROOT }
+			988 = { add_core_of = ROOT }
+			444 = { add_core_of = ROOT }
+			1012 = { add_core_of = ROOT }
+			732 = { add_core_of = ROOT }
+			404 = { add_core_of = ROOT }
+			1004 = { add_core_of = ROOT }
+			416 = { add_core_of = ROOT }
+			1003 = { add_core_of = ROOT }
+			410 = { add_core_of = ROOT }
+			414 = { add_core_of = ROOT }
+			418 = { add_core_of = ROOT }
+			266 = { add_core_of = ROOT }
+			1002 = { add_core_of = ROOT }
+			411 = { add_core_of = ROOT }
+			
+			hidden_effect = {
+				set_global_flag = formed_samanid_empire_flag
 			}
 		}
 
@@ -15918,6 +16592,7 @@ form_ethiopian_empire_category  = {
 			883 = { add_core_of = ROOT }
 			551 = { add_core_of = ROOT }
 			886 = { add_core_of = ROOT }
+			992 = { add_core_of = ROOT }
 		
 			hidden_effect = { 
 				#TODO_TA make news event 
@@ -16925,85 +17600,76 @@ greater_italy_category = {
 			custom_trigger_tooltip = {
 				tooltip = greater_italy_required_other_states 
 				AND = {
-					OR = {
-						ITA = { 
-						controls_state = 1 # Corsica 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 1 # Corsica
-						}
-					}
-					OR = {
-						ITA = { 
-						controls_state = 846 # Ticino 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 846 # Ticino
+					1 = { #Corsica
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
 						}
 					}
-					OR = {
-						ITA = { 
-						controls_state = 735 # Savoy 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 735 # Savoy
-						}
-					}
-					OR = {
-						ITA = { 
-						controls_state = 163 # Zara 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 163 # Zara
+					846 = { # Ticino
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
 						}
 					}
-					OR = {
-						ITA = { 
-						controls_state = 103 # Dalmatia 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 103 # Dalmatia
-						}
-					}
-					OR = {
-						ITA = { 
-						controls_state = 853 # Ljubljana 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 853 # Ljubljana
+					735 = { # Savoy
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
 						}
 					}
-					OR = {
-						ITA = { 
-						controls_state = 116 # Malta 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 116 # Malta
-						}
-					}
-					OR = {
-						ITA = { 
-						controls_state = 182 # Crete 
-						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 182 # Crete
+					163 = { # Zara
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
 						}
 					}
-					OR = {
-						ITA = { 
-						controls_state = 164 # Dodecaneso 
+					103 = { # Dalmatia
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
 						}
-						any_country = {
-							is_subject_of = ITA
-							controls_state = 164 # Dodecaneso
+					}
+					853 = { # Ljubljana
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
+						}
+					}
+					116 = { # Malta
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
+						}
+					}
+					182 = { # Crete
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
+						}
+					}
+					164 = { # Dodecaneso
+						controller = {
+							OR = {
+								tag = ITA
+								is_subject_of = ITA
+							}
 						}
 					}
 				}
@@ -17167,121 +17833,108 @@ form_sweden_hungary_category = {
 			custom_trigger_tooltip = {
 				tooltip = sweden_hungary_required_other_states 
 				AND = {
-					OR = {
-						HUN = { 
-						controls_state = 138 # Skåne 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 138 # Skåne 
-						}
-					}
-					OR = {
-						HUN = { 
-						controls_state = 139 # Småland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 139 # Småland
+					138 = { #Skåne
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
-					OR = {
-						HUN = { 
-						controls_state = 140 # Västergötland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 140 # Västergötland
-						}
-					}
-					OR = {
-						HUN = { 
-						controls_state = 915 # Bohuslän 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 915 # Bohuslän
+					139 = { #Småland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
-					OR = {
-						HUN = { 
-						controls_state = 124 # Gotland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 124 # Gotland
-						}
-					}
-					OR = {
-						HUN = { 
-						controls_state = 913 # Östergötland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 913 # Östergötland
+					140 = { #Västergötland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
-					OR = {
-						HUN = { 
-						controls_state = 919 # Värmland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 919 # Värmland
-						}
-					}
-					OR = {
-						HUN = { 
-						controls_state = 141 # Södermanland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 141 # Södermanland
+					915 = { #Bohuslän
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
-					OR = {
-						HUN = { 
-						controls_state = 916 # Dalarna 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 916 # Dalarna
-						}
-					}
-					OR = {
-						HUN = { 
-						controls_state = 38 # Gävleborg 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 38 # Gävleborg
+					124 = { #Gotland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
-					OR = {
-						HUN = { 
-						controls_state = 917 # Jämtland 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 917 # Jämtland
-						}
-					}
-					OR = {
-						HUN = { 
-						controls_state = 918 # Västerbotten 
-						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 918 # Västerbotten
+					913 = { #Östergötland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
-					OR = {
-						HUN = { 
-						controls_state = 666 # Norrbotten 
+					919 = { #Värmland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
-						any_country = {
-							is_subject_of = HUN
-							controls_state = 666 # Norrbotten
+					}
+					141 = { #Södermanland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
+						}
+					}
+					916 = { #Dalarna
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
+						}
+					}
+					38 = { #Gävleborg
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
+						}
+					}
+					917 = { #Jämtland
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
+						}
+					}
+					918 = { #Västerbotten
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
+						}
+					}
+					666 = { #Norrbotten
+						controller = {
+							OR = {
+								tag = HUN
+								is_subject_of = HUN
+							}
 						}
 					}
 				}
@@ -19828,6 +20481,12 @@ greater_mongolia_category = {
 
 		visible = {
 			NOT = { has_global_flag = greater_mongolia_formed_flag }
+			IF = {
+				limit = {
+					original_tag = AFG
+				}
+				has_completed_focus = AFG_heirs_of_the_chagatai
+			}
 		}
 
 		available = {
@@ -19852,6 +20511,7 @@ greater_mongolia_category = {
 			controls_state = 616
 			controls_state = 1043 
 			controls_state = 1040 
+			controls_state = 1039  
 
 		}
 
@@ -19879,16 +20539,23 @@ greater_mongolia_category = {
 				state = 616
 				state = 1043 
 				state = 1040 
+				state = 1039 
 			}
 		}
 
 		complete_effect = {
-			hidden_effect = {
-				drop_cosmetic_tag = yes
+			IF = {
+				limit = {
+					NOT = {
+						original_tag = AFG # They keep their second empire tag 
+					}
+				}
+				hidden_effect = {
+					drop_cosmetic_tag = yes
+				}
+				set_cosmetic_tag = greater_mongolia 
+				custom_effect_tooltip = generic_skip_one_line_tt
 			}
-			set_cosmetic_tag = greater_mongolia 
-
-			custom_effect_tooltip = generic_skip_one_line_tt
 			
 			add_state_core = 818
 			add_state_core = 817
@@ -19910,6 +20577,7 @@ greater_mongolia_category = {
 			add_state_core = 616
 			add_state_core = 1043 
 			add_state_core = 1040 
+			add_state_core = 1039 
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
@@ -20267,7 +20935,7 @@ GOE_form_hindustan_category = {
 			1005 = { add_claim_by = ROOT }
 
 			hidden_effect = {  
-				news_event = { id = news.410 hours = 6 }
+				news_event = { id = GOE_RAJ_news.4 hours = 6 }
 				set_global_flag = form_hindustan_flag
 			}
 		}

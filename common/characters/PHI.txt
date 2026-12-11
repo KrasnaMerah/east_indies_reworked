@@ -955,7 +955,6 @@ characters={
 
 	### Military advisors
 
-
 	PHI_richard_marshall = {
 		name = PHI_richard_marshall
 
@@ -994,7 +993,6 @@ characters={
 		}
 
 	}
-
 
 	PHI_lewis_c_beebe = {
 		name = PHI_lewis_c_beebe
@@ -1129,7 +1127,6 @@ characters={
 
 
 ## Branch heads
-
 
 	PHI_jesus_villamor = {
 		name = PHI_jesus_villamor
@@ -1362,7 +1359,6 @@ characters={
 
 ### Theorists
 
-
 	PHI_russell_volckmann = {
 		name = PHI_russell_volckmann
 
@@ -1456,7 +1452,6 @@ characters={
 			}
 		}
 	}
-
 
 	PHI_vicente_p_lim = {
 		instance = {
@@ -1694,6 +1689,7 @@ characters={
 
 
 ## Admirals
+
 	PHI_jose_v_andrada={
 		instance = { ## DLC
 
@@ -1878,7 +1874,6 @@ characters={
 			}
 		}
 	}
-
 
 	PHI_thomas_hart={
 		instance = {

@@ -1848,7 +1848,7 @@ focus_tree = {
 				}
 			}
 			WPG = {
-				set_cosmetic_tag = PPA_HOL
+				set_cosmetic_tag = WPG_HOL
 			}
 			hidden_effect = {
 				WPG = {
@@ -1892,7 +1892,7 @@ focus_tree = {
 		}
 		prerequisite = { focus = HOL_the_crown_jewel_colony }
 		mutually_exclusive = { focus = HOL_the_zuiderzee_works }
-		icon = GFX_focus_generic_treaty
+		icon = GFX_focus_INS_crush_nationalism
 		x = 2
 		y = 3
 		relative_position_id = HOL_the_crown_jewel_colony

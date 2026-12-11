@@ -1546,10 +1546,336 @@ JAP = {
 
 }
 
+# EZO
+EZO = {
+	male = {
+		names = {
+			Aritomo
+			Goro Gentaro Gonnohyoe
+			Heihachiro Hiroshi Hikonojo Hyoe Hayao
+			Iwao
+			Jiro Jinzaburo
+			Kiyotaka Kuranosuke Kozo Kantaro Koichiro Kagenori Kageaki Kotohito Keisuke Kazushige Kenkichi
+			Maresuke Masujiro Michisura Masatake Mitsuomi Mitsue Mineo
+			Nariaki Nobuyoshi
+			Rokuro
+			Sukeyuki Sukenori Shoin Sumiyoshi Samata Soroku Shichiro Shigeto Sotokichi Shigeru Sadao Shinsaku
+			Takayoshi Takamori Toshimichi Tsugumichi Tadakuni Tomonosuke Taro Toshiyoshi Tetsutaro Taruhito Takeaki Tamemoto Tomasaburo
+			Yoshika Yoshinobu Yoshimichi Yoshida Yasukata Yahachi Yusaku Yoshifuru Yoshinori Yasuyoshi
+		}
+	}
+	female = {
+		names = { Aimi Asami Asuka Ai Aki Fujiko Kaori Kimiko Haruno Hanako Kotoe Masae Junko Itsumi Chie Chitose Chiyo Mai Maki Nodoka Ruri Sae Sachie Yae Nami Ritsuko }
+	}
+	surnames = {
+		Arisugawa Arichi Akiyama Araki
+		Dewa
+		Enomoto
+		Hasegawa Honjo
+		Ito Inoue Ichinohe Itagaki
+		Kido Kuroda Katsura Kodama Kabayama Kawamura Kuroki Kawakami Kamimura Kataoka Kamio Kato Kanin Katsu
+		Makino Muto Minami Masaki Matsudaira
+		Nakamuta Nogi Nire Nozu
+		Okubo Oyama Omura Oku Okada Osumi
+		Saigo Suzuki Sato Sakura Shibayama Shimamura Shirakawa
+		Togo Takashima Tsuboi Tachibana Terauchi Tamon Takasugi Tokugawa
+		Uehara Uryu Ugaki Ueda
+		Yamagata Yamamoto Yamakawa Yashiro Yui Yamashita Yamaya
+	}
+	callsigns = { Viper Lightning Devil Dragon Fury Bat Beer Sake Demon Dirty Lance Panther Shogun Vampire "War Lord" }
+	prefix = o_operation
+		first = {
+			o_ichi
+			o_ni
+			o_san
+			o_yon
+			o_ko
+			o_roku
+			o_nana
+			o_hachi
+			o_kyu
+			o_ju
+			o_ju_ichi
+			o_ju_ni
+			o_ju_san
+			o_ju_yon
+			o_ju_ko
+			o_ju_roku
+			o_ju_hachi
+			o_ju_kyu
+			o_ni_ju
+			o_ni_ju_ichi
+			o_ni_ju_ni
+			o_ni_ju_san
+			o_ni_ju_yon
+			o_ni_ju_ko
+			o_ni_ju_roku
+			o_ni_ju_hachi
+			o_ni_ju_kyu
+			o_san_ju
+			o_san_ju_ichi
+			o_san_ju_ni
+			o_san_ju_san
+			o_san_ju_yon
+			o_san_ju_ko
+			o_san_ju_roku
+			o_san_ju_hachi
+			o_san_ju_kyu
+			o_yon_ju
+			o_yon_ju_ichi
+			o_yon_ju_ni
+			o_yon_ju_san
+			o_yon_ju_yon
+			o_yon_ju_ko
+			o_yon_ju_roku
+			o_yon_ju_hachi
+			o_yon_ju_kyu
+			o_roku_ju
+			o_roku_ju_ichi
+			o_roku_ju_ni
+			o_roku_ju_san
+			o_roku_ju_yon
+			o_roku_ju_ko
+			o_roku_ju_roku
+			o_roku_ju_hachi
+			o_roku_ju_kyu
+		}
+		second = {
+			o_go
+		}
+	operation = {
+		142 = {
+			o_fu
+		}
+		105 = {
+			o_ai
+		}
+		159 = {
+			o_e
+			o_b
+		}
+		187 = {
+			o_de
+			o_l
+			o_t
+		}
+		158 = {
+			o_de
+		}
+		167 = {
+			o_de
+			o_sr
+		}
+		289 = {
+			o_t
+		}
+		188 = {
+			o_t
+		}
+		160 = {
+			o_m
+		}
+		33 = {
+			o_al
+		}
+		189 = {
+			o_b
+		}
+		101 = {
+			o_d
+		}
+		93 = {
+			o_j
+		}
+		178 = {
+			o_fs
+		}
+		167 = {
+			o_mo
+		}
+		97 = {
+			o_ry
+		}
+		95 = {
+			o_mi
+		}
+	}
 
+}
 
+# OKINAWA
+OKN = {
+	male = {
+		names = {
+			Aritomo
+			Goro Gentaro Gonnohyoe
+			Heihachiro Hiroshi Hikonojo Hyoe Hayao
+			Iwao
+			Jiro Jinzaburo
+			Kiyotaka Kuranosuke Kozo Kantaro Koichiro Kagenori Kageaki Kotohito Keisuke Kazushige Kenkichi
+			Maresuke Masujiro Michisura Masatake Mitsuomi Mitsue Mineo
+			Nariaki Nobuyoshi
+			Rokuro
+			Sukeyuki Sukenori Shoin Sumiyoshi Samata Soroku Shichiro Shigeto Sotokichi Shigeru Sadao Shinsaku
+			Takayoshi Takamori Toshimichi Tsugumichi Tadakuni Tomonosuke Taro Toshiyoshi Tetsutaro Taruhito Takeaki Tamemoto Tomasaburo
+			Yoshika Yoshinobu Yoshimichi Yoshida Yasukata Yahachi Yusaku Yoshifuru Yoshinori Yasuyoshi
+		}
+	}
+	female = {
+		names = { Aimi Asami Asuka Ai Aki Fujiko Kaori Kimiko Haruno Hanako Kotoe Masae Junko Itsumi Chie Chitose Chiyo Mai Maki Nodoka Ruri Sae Sachie Yae Nami Ritsuko }
+	}
+	surnames = {
+		Arisugawa Arichi Akiyama Araki
+		Dewa
+		Enomoto
+		Hasegawa Honjo
+		Ito Inoue Ichinohe Itagaki
+		Kido Kuroda Katsura Kodama Kabayama Kawamura Kuroki Kawakami Kamimura Kataoka Kamio Kato Kanin Katsu
+		Makino Muto Minami Masaki Matsudaira
+		Nakamuta Nogi Nire Nozu
+		Okubo Oyama Omura Oku Okada Osumi
+		Saigo Suzuki Sato Sakura Shibayama Shimamura Shirakawa
+		Togo Takashima Tsuboi Tachibana Terauchi Tamon Takasugi Tokugawa
+		Uehara Uryu Ugaki Ueda
+		Yamagata Yamamoto Yamakawa Yashiro Yui Yamashita Yamaya
+	}
+	callsigns = { Viper Lightning Devil Dragon Fury Bat Beer Sake Demon Dirty Lance Panther Shogun Vampire "War Lord" }
+	prefix = o_operation
+		first = {
+			o_ichi
+			o_ni
+			o_san
+			o_yon
+			o_ko
+			o_roku
+			o_nana
+			o_hachi
+			o_kyu
+			o_ju
+			o_ju_ichi
+			o_ju_ni
+			o_ju_san
+			o_ju_yon
+			o_ju_ko
+			o_ju_roku
+			o_ju_hachi
+			o_ju_kyu
+			o_ni_ju
+			o_ni_ju_ichi
+			o_ni_ju_ni
+			o_ni_ju_san
+			o_ni_ju_yon
+			o_ni_ju_ko
+			o_ni_ju_roku
+			o_ni_ju_hachi
+			o_ni_ju_kyu
+			o_san_ju
+			o_san_ju_ichi
+			o_san_ju_ni
+			o_san_ju_san
+			o_san_ju_yon
+			o_san_ju_ko
+			o_san_ju_roku
+			o_san_ju_hachi
+			o_san_ju_kyu
+			o_yon_ju
+			o_yon_ju_ichi
+			o_yon_ju_ni
+			o_yon_ju_san
+			o_yon_ju_yon
+			o_yon_ju_ko
+			o_yon_ju_roku
+			o_yon_ju_hachi
+			o_yon_ju_kyu
+			o_roku_ju
+			o_roku_ju_ichi
+			o_roku_ju_ni
+			o_roku_ju_san
+			o_roku_ju_yon
+			o_roku_ju_ko
+			o_roku_ju_roku
+			o_roku_ju_hachi
+			o_roku_ju_kyu
+		}
+		second = {
+			o_go
+		}
+	operation = {
+		142 = {
+			o_fu
+		}
+		105 = {
+			o_ai
+		}
+		159 = {
+			o_e
+			o_b
+		}
+		187 = {
+			o_de
+			o_l
+			o_t
+		}
+		158 = {
+			o_de
+		}
+		167 = {
+			o_de
+			o_sr
+		}
+		289 = {
+			o_t
+		}
+		188 = {
+			o_t
+		}
+		160 = {
+			o_m
+		}
+		33 = {
+			o_al
+		}
+		189 = {
+			o_b
+		}
+		101 = {
+			o_d
+		}
+		93 = {
+			o_j
+		}
+		178 = {
+			o_fs
+		}
+		167 = {
+			o_mo
+		}
+		97 = {
+			o_ry
+		}
+		95 = {
+			o_mi
+		}
+	}
 
+}
 
+# Ainu
+ANU = {
+	male = {
+		names = {
+			Apasam-kamuy Atuy Bikki Chikap Cikap-kamuy Hakumakle Harukor Hitasho Isonash Kamuima Kamuy Kandakoro-Kamuy Kim-un-kamuy Kinalabukk Kina-sut-kamuy Koa-kanno Kotan-kar-kamuy Kuuchinklo Kuuklekle Mosirkara-kamuy Narasu Nusa-kor-kamuy Pauchi-kamuy Poiyaunpe Repun-kamuy Shinda Shiramba-kamuy Turushino Turushno 
+		}
+	}
+	female = {
+		names = {
+			Abenanka Hakumakle Hasinaw-uk-kamuy Imekanu Kakula Kenas-unarpe Kimyo Muisashimats Niutanimats Peramonkoro Resunotek Tanelankemats Tokapcup-kamuy Waka-ush-kamuy Yushkep-kamuy 
+		}
+	}
+	surnames = {
+		Petei Bete Akibe Chinna Chiri Hei Niyuki Shitaku Kaizawa Boshidomari Naesawa Inube Ikabe Atsubetsu Arikushi Ikashi Ikashiki Isori Itakari Itaku Iboshi Urokogawa Kawanano Kotanba Konobu Sakaori Sashima Saruma Sanbara Shiiku Shike Shikocha Shiranushi Suebe Sorachi Chiriki Tsukimoto Tsubosawa Teguwa Temuro Togani Tomina Torikishi Naehata Namako Nukishio Hauta Hashibami Hatozawa Barado Fuchine Benkai Hōnen Hodoki Horomura Mamiya Miteki Miharu Mue Monbetsu Ratsu Rikube Anchikar Kamui Morueran Naiporo Nitai Nupurpet Petkotan Rusut Satporopet Shikot Toya Upash
+	}
+}
 
 ###############################################################
 # Scandinavia
@@ -1742,27 +2068,60 @@ LAT = {
 ###############################################################
 # Eastern Europe
 ###############################################################
+
 ROM = {
 	male = {
 		names = {
-			Adrian Alexandru Andrei Anton Artur Bogdan Carol Cezar Constantin Constin
+			Adrian Alexandru Andrei Anton Artur Bogdan Carol Cezar Constantin Costin
 			Cosmin Daniel Dumitru Emanuel Eremia Eugen Ferdinand Flaviu Florea Gheorghe
 			Grigore Henric Horatiu Iacob Ilie Ioan Ion Iosif Iulian
 			Iuliu Laurentiu Leontin Luca Lucian Mihai Mircea Nicolae Ovidiu Petru
 			Radu Sergiu Silviu Simion Stefan Valeriu Vasile Victor Vintila Vlad
-		  }
+			Aurel Aurelian Avram Barbu Calin Camil Ciprian Claudiu Cornel Corneliu 
+			Cristea Cristian Dan Darius Dinu Dorin Doru Dragos Eduard Emil Emilian 
+			Ernest Filip Florin Gabriel Gavril Gelu George Gherman Horia Ilarion Iorgu 
+			Irimie Justin Lazar Leon Liviu Macarie Manole Marcel Marian Marin Marius 
+			Matei Maxim Maximilian Miron Moise Nae Neagoe Neculai Octav Octavian Paun 
+			Pavel Petre Pompiliu Relu Remus Romeo Romulus Sabin Sandu Sava Sebastian 
+			Sever Silvestru Sorin Stelian Teodor Tiberiu Titus Toma Traian Tudor 
+			Valentin Viorel Virgil Vladimir Voicu Zaharia Zamfir Catalin Burebista
+		}
 	}
 	female = {
-		names = { Andrea Adriana Beatrice Bianca Juliana Ina Eugenia Nadia Sanda Sabina Raluca Ramona Rodica Patricia Liliana Felicia Corina }
+		names = { 
+			Andrea Adriana Beatrice Bianca Iuliana Ina Eugenia Nadia Sanda Sabina 
+			Raluca Ramona Rodica Patricia Liliana Felicia Corina 
+			Maria Elena Ioana Ana Viorica Georgeta Lucretia Ecaterina Elisabeta 
+			Florica Margareta Aurelia Silvia Victoria Constanta Ileana Magdalena 
+			Livia Angela Virginia Marioara Stela Valeria Eleonora Elvira Iulia 
+			Doina Lenuta Mariana Mihaela Smaranda Tudora Vasilica Zoita
+		}
 	}
 	surnames = {
-		Chifu Angelescu Antonescu Argetoianu Averescu Baldescu Barozzi Berindei Cernat Christecu Cihoski
-		Ciuperca Coanda Crainiceanu Critescu Culcer Cuza Dona Dragalina Dumitrescu
-		Falcoianu Florescu Gardescu Grigorescu Froza Harjeu Holban Iancovescu Iliasevici Iliescu
-		Ionascu Ionescu Ionitiu Koslinski Lahovary Lupescu Mardarescu Murgescu Poenaru Prezan
-		Salajan Samsonovici Schitiu Scodrea Slaniceanu Steflea Tatarascu Tenescu Vaitoianu Zottu
-	 }
-	callsigns = { }
+		Chifu Angelescu Antonescu Argetoianu Averescu Baldescu Barozzi Berindei Cernat 
+		Christescu Cihoski Ciuperca Coanda Crainiceanu Cristescu Culcer Cuza Dona 
+		Dragalina Dumitrescu Falcoianu Florescu Gardescu Grigorescu Groza Harjeu 
+		Holban Iancovescu Iliasevici Iliescu Ionascu Ionescu Ionitiu Koslinski Lahovary 
+		Lupescu Mardarescu Murgescu Poenaru Prezan Salajan Samsonovici Schitiu Scodrea 
+		Slaniceanu Steflea Tatarescu Tenescu Vaitoianu Zottu
+		Aldea Alexandrescu Andrei Andreescu Anghel Apostol Avramescu Balanescu Balan 
+		Banateanu Barna Barladeanu Botez Botezatu Bratianu Bucur Bunea Calinescu 
+		Cantacuzino Carafoli Carp Carstea Campianu Campeanu Cazacu Ciobanu Ciuca Cocis 
+		Codreanu Coman Constantinescu Cornea Costache Costea Cristea Croitoru Danciu 
+		Dascalu David Diaconescu Dima Dinescu Dobre Dobrescu Dogaru Dragan Draghici 
+		Ene Enescu Filipescu Gafencu Georgescu Gheorghe Gheorghiu Ghita Giurescu Goga 
+		Iacob Ignat Ilie Ionita Iorga Lazarescu Leca Luca Lupu Macovei Madgearu Manea 
+		Maniu Manole Manescu Margarit Marinescu Matei Mihai Mihalache Mihailescu Minea 
+		Mirea Miron Mocanu Mogos Moisil Moldovan Moraru Munteanu Muresan Neacsu Neagu 
+		Nedelcu Nistor Nita Nitescu Olaru Olteanu Oprea Opris Panait Parvu Patrascu Paun 
+		Petre Petrescu Pintea Pintilie Pop Popa Popescu Preda Puiu Radescu Radulescu Radu 
+		Rosu Rotaru Rusu Sandu Sava Savescu Sarbu Simion Sima Soare Stan Stanescu State 
+		Stefan Stefanescu Stoian Stoica Suciu Tanase Tarlea Teodorescu Titulescu Toma 
+		Tomescu Tudor Tudose Varga Vasile Vasilescu Vlad Voicu Voinea Vulpe Zamfir
+	}
+	callsigns = { 
+		"Dracul" "Zmeul" "Lupul" "Corbul" "Vulturul" "Fantoma" "Fulgerul" "Spaima" "Soimul" "Nebunul"
+	}
 }
 
 YUG = {
@@ -2116,6 +2475,25 @@ SIL = {
 }
 
 KSH = {
+	male = {
+		names = { Jakub Kacper Filip Szymon Jan Antoni Michał Wojciech Mateusz
+			 Bartosz Tomasz Grzegorz Zbigniew Piotr Maksymilian Paweł Łukasz Marcin Igor
+			 Leszek
+		}
+		surnames = {
+			Nowak Kowalski Wiśniewski Kamiński Lewandowski Zieliński Szymański
+		 	Dąbrowski Kozłowski Jankowski Kwiatkowski Wojciechowski Piotrowski Grabowski
+		 	Aleksandrowicz Koter
+		  }
+	}
+	female = {
+		names = { "Zofia" "Wiktoria" "Natalia" "Renata" "Elżbieta" }
+		surnames = { "Nowakowska" "Kowalska" "Wiśniewska" "Kamińska" "Lewandowska" "Zielińska" "Szymańska" "Dąbrowska" "Kozłowska" "Jankowska" "Kwiatkowska" "Wojciechowska" "Piotrowska" "Grabowska" }
+	}
+	surnames = { "Kowalczyk" "Wójcik" "Woźniak" "Mazur" "Krawczyk" "Kaczmarek" }
+}
+
+GAL = {
 	male = {
 		names = { Jakub Kacper Filip Szymon Jan Antoni Michał Wojciech Mateusz
 			 Bartosz Tomasz Grzegorz Zbigniew Piotr Maksymilian Paweł Łukasz Marcin Igor
@@ -2844,6 +3222,22 @@ RKH = {
 	}
 }
 
+SDL = {
+	male = {
+		names = {
+			Ezekiel Maximilian Felix Erich Gerhard Gunther Otto Walter Wilhelm Heinz Hermann Heinrich
+			Theodor Hans Anton Joachim Max Emil Peter Fritz Otto Adolf Tobias Staffan Marco Karl Arthur Kurt Franz Johann Paul Reinhold Manfred Julius Siegfried Josef Dietmar Bruno Edmund Ludwig Alois Egon Helmut Leopold Vinzenz Siegmund Hannes Matthias Volker Lothar
+		}
+	}
+	female = {
+		names = { Sandra Maria Anna Anne Hannah Hildegard Sarah Elizabeth Charlotte Adelheid Juliane Irene Barbara Friedericke Edith Klara Renate Traudl Regina Franziska Gudrun Rosa Maria Sabine Stefanie Else Kathrin Hedwig Ursula Liesl Irmgard Heiderun Brigitte Immaculata Dolores}
+	}
+	surnames = { Lugmair Neudinger Muller Schmidt Schneider Fischer Meyer Weber Schulz Wagner Hartmann Rall Barkhorn
+		Becker Hoffmann Graf Erhler Hafner Lipfert Brendel Stotz Kirschner Lang Sturm
+		Beisswenger Duttmann Wilbs Berglen Behrmann Hammerschmied Feistritzer Freibauer Aufschnaiter Blümelhuber Hipfinger Hinterholzer Glück Grubenthal Dietrichstein Herz Herzstark Maier Holzknecht Huber Haas Stöckl
+	}
+	callsigns = { }
+}
 
 AUS = {
 	male = {
@@ -3468,7 +3862,14 @@ IRQ = {
 			Fawzi Fuad Halil Hasan Hisham Ibrahim Ishaq Iskandar Jamal Kamil Khalid
 			Muhammad Mustafa "Nur al-Din" "Sa'd al-Din" Salim Shukri
 			Tawfiq Umar Uthman Yahya Yusuf Zafir
-		 }
+		}
+		surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
+				"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
+				"ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali"
+				"ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid"
+				"ibn Muhammad" "ibn Mustafa" "ibn Salim"
+				"ibn Umar" "ibn Uthman" "ibn Yusuf"
+		}
 	}
 	female = {
 		names = {
@@ -3476,14 +3877,14 @@ IRQ = {
 			Jamila Khadija Majida Mariam Maria Nabila Nura Radiya Rana Sacmis Safiya
 			Samira Suhaila Tawaret Taweret Titi Thuriya Zara Zahra Zahra
 		}
-	}
-	surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
-			"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
-			"ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali"
-			"ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid"
-			"ibn Muhammad" "ibn Mustafa" "ibn Salim"
-			"ibn Umar" "ibn Uthman" "ibn Yusuf"
+		surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
+				"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
+				"bint Abd Allah" "bint Abd al-Qadir" "bint Abu Bakr" "bint Ahmad" "bint Ali"
+				"bint Fuad" "bint Halil" "bint Hasan" "bint Hisham" "bint Ishaq" "bint Ja'far" "ibm Kamil" "bint Khalid"
+				"bint Muhammad" "bint Mustafa" "bint Salim"
+				"bint Umar" "bint Uthman" "bint Yusuf"
 
+		}
 	}
 	callsigns = { }
 }
@@ -3511,6 +3912,13 @@ RAR = {
 		names = { 
 			Karim "Abd Allah" "Abd al-Karim" "Abd al-Malik" "Abd al-Qadir" "Abd al-Rahman" Ahmad Ali Fawzi Fuad Halil Hasan Hisham Ibrahim Ishaq Iskandar Jamal Kamil Khalid Muhammad Mustafa "Nur al-Din" "Sa'd al-Din" Salim Shukri Tawfiq Umar Uthman Yahya Yusuf Zafir
 		}
+		surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
+				"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
+				"ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali"
+				"ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid"
+				"ibn Muhammad" "ibn Mustafa" "ibn Salim"
+				"ibn Umar" "ibn Uthman" "ibn Yusuf"
+		}
 	}
 	female = {
 		names = {
@@ -3518,14 +3926,13 @@ RAR = {
 			Jamila Khadija Majida Mariam Maria Nabila Nura Radiya Rana Sacmis Safiya
 			Samira Suhaila Tawaret Taweret Titi Thuriya Zara Zahra Zahra
 		}
-	}
-	surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
-			"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
-			"ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali"
-			"ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid"
-			"ibn Muhammad" "ibn Mustafa" "ibn Salim"
-			"ibn Umar" "ibn Uthman" "ibn Yusuf"
-
+		surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
+				"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
+				"bint Abd Allah" "bint Abd al-Qadir" "bint Abu Bakr" "bint Ahmad" "bint Ali"
+				"bint Fuad" "bint Halil" "bint Hasan" "bint Hisham" "bint Ishaq" "bint Ja'far" "ibm Kamil" "bint Khalid"
+				"bint Muhammad" "bint Mustafa" "bint Salim"
+				"bint Umar" "bint Uthman" "bint Yusuf"
+		}
 	}
 	callsigns = { }
 }
@@ -5127,8 +5534,59 @@ TAH = {
 	callsigns = { }
 }
 
+# Vanuatu
+VAN = {
+	male = {
+		names = {
+			Aalona Ahulani Ainalani Akeakamai Alani Aluala Alealani Alohilani Anakalia Anuenue "'Ehukai" "'Ewalani" "Ha'aheo" Heleakala
+			Hanalei Hanohano "Hau'oli" "Hi'iaka" "Ho'okano" Hualani Ikepela "Ka'aukai" Kahananui Kaheleha Kaikea Kainalu Kalauokalani
+			Kaleoikaika Kamehu "Kameha'o" Kamehameha Kawaiola Kehaulani Kelupaina Keonoana Lanakila Lehuanani Lokelani Lono
+			Makaleka Makikonu Mauna Momilani Nohealani Polola Sanoe Ualani Uluwehi Wailani Waipuna Pili
+		}
+	}
+	female = {
+		names = {
+			Alamea Alaula Alika Elikapeka Halia Iokina Iolana Kailani Kalea Kamaile Kamea Kanoa Kawena Keala Keola Keona Kiele Kina
+			Kinipela Konane Lahela Lanai Lani Leiko Leilani Liliha Lilo Luana Mahina Maile Makana Makelina Malana Maleah Malia Mana
+			Miliani Moana Nalanie Napua Noelani Nohealani Okalani Onaona Palila Pilialoha Ulani
+		}
+	}
+	surnames = {
+		Aalona Ahulani Ainalani Akeakamai Alani Aluala Alealani Alohilani Anakalia Anuenue "'Ehukai" "'Ewalani" "Ha'aheo" Heleakala
+		Hanalei Hanohano "Hau'oli" "Hi'iaka" "Ho'okano" Hualani Ikepela "Ka'aukai" Kahananui Kaheleha Kaikea Kainalu Kalauokalani
+		Kaleoikaika Kamehu "Kameha'o" Kamehameha Kawaiola Kehaulani Kelupaina Keonoana Lanakila Lehuanani Lokelani Lono
+		Makaleka Makikonu Mauna Momilani Nohealani Polola Sanoe Ualani Uluwehi Wailani Waipuna Pili
+	}
+	callsigns = { }
+}
+
 #Micronesia
 FSM = {
+	male = {
+		names = {
+			Akamu Aloha Alohilani Analu Aolani Aulani Aulii Feleti Inoke Iolani Ipo Iwalani Kai Kaili Kaipo Kalani Kale Kalei Kapena
+			Kapono Keahi Kealii Keani Keanu Keiki Kelii Keon Keoni Kimo Konala Liko Loe Lulani Makaio Makani Malo Mauli Mele Moke
+			Nalani Oke Palani Pekelo
+		}
+	}
+	female = {
+		names = {
+			Alamea Alaula Alika Elikapeka Halia Iokina Iolana Kailani Kalea Kamaile Kamea Kanoa Kawena Keala Keola Keona Kiele Kina
+			Kinipela Konane Lahela Lanai Lani Leiko Leilani Liliha Lilo Luana Mahina Maile Makana Makelina Malana Maleah Malia Mana
+			Miliani Moana Nalanie Napua Noelani Nohealani Okalani Onaona Palila Pilialoha Ulani
+		}
+	}
+	surnames = {
+			Aalona Ahulani Ainalani Akeakamai Alani Aluala Alealani Alohilani Anakalia Anuenue "'Ehukai" "'Ewalani" "Ha'aheo" Heleakala
+			Hanalei Hanohano "Hau'oli" "Hi'iaka" "Ho'okano" Hualani Ikepela "Ka'aukai" Kahananui Kaheleha Kaikea Kainalu Kalauokalani
+			Kaleoikaika Kamehu "Kameha'o" Kamehameha Kawaiola Kehaulani Kelupaina Keonoana Lanakila Lehuanani Lokelani Lono
+			Makaleka Makikonu Mauna Momilani Nohealani Polola Sanoe Ualani Uluwehi Wailani Waipuna
+	}
+	callsigns = { }
+}
+
+#Palau
+PLU = {
 	male = {
 		names = {
 			Akamu Aloha Alohilani Analu Aolani Aulani Aulii Feleti Inoke Iolani Ipo Iwalani Kai Kaili Kaipo Kalani Kale Kalei Kapena
@@ -5179,6 +5637,31 @@ GUM = {
 
 #Solomon Islands
 SOL = {
+	male = {
+		names = {
+			Akamu Aloha Alohilani Analu Aolani Aulani Aulii Feleti Inoke Iolani Ipo Iwalani Kai Kaili Kaipo Kalani Kale Kalei Kapena
+			Kapono Keahi Kealii Keani Keanu Keiki Kelii Keon Keoni Kimo Konala Liko Loe Lulani Makaio Makani Malo Mauli Mele Moke
+			Nalani Oke Palani Pekelo
+		}
+	}
+	female = {
+		names = {
+			Alamea Alaula Alika Elikapeka Halia Iokina Iolana Kailani Kalea Kamaile Kamea Kanoa Kawena Keala Keola Keona Kiele Kina
+			Kinipela Konane Lahela Lanai Lani Leiko Leilani Liliha Lilo Luana Mahina Maile Makana Makelina Malana Maleah Malia Mana
+			Miliani Moana Nalanie Napua Noelani Nohealani Okalani Onaona Palila Pilialoha Ulani
+		}
+	}
+	surnames = {
+			Aalona Ahulani Ainalani Akeakamai Alani Aluala Alealani Alohilani Anakalia Anuenue "'Ehukai" "'Ewalani" "Ha'aheo" Heleakala
+			Hanalei Hanohano "Hau'oli" "Hi'iaka" "Ho'okano" Hualani Ikepela "Ka'aukai" Kahananui Kaheleha Kaikea Kainalu Kalauokalani
+			Kaleoikaika Kamehu "Kameha'o" Kamehameha Kawaiola Kehaulani Kelupaina Keonoana Lanakila Lehuanani Lokelani Lono
+			Makaleka Makikonu Mauna Momilani Nohealani Polola Sanoe Ualani Uluwehi Wailani Waipuna
+	}
+	callsigns = { }
+}
+
+# Bougainville
+BOU = {
 	male = {
 		names = {
 			Akamu Aloha Alohilani Analu Aolani Aulani Aulii Feleti Inoke Iolani Ipo Iwalani Kai Kaili Kaipo Kalani Kale Kalei Kapena
@@ -6330,7 +6813,7 @@ TOG = {
 }
 
 #Ghana
-GAH = {
+GHA = {
 	male = {
 		names = {
 			Abdul Ablade Akwasi Albert Alex Aliu Anthony Ataa Austin Ave Awal Ben Bernard Cephas Clement Daniel Ebenezer Eddie Edward El Elom Emmanuel Ephraim Eric Francis Frank Fred George Gloria Godfried Gyearbuor Hilla
@@ -6405,15 +6888,19 @@ MLI = {
 			Abdoulaye Abu Adama Afel Alioune Alpha Amadou Amadu Barema Boucader Brehima Cheick Daba Dramane Drissa Habib Ibrahima Ismael Issa Janvier "Jean-Charles" Keletigui Koman Lamine Louis Mamadou Manthia Mari Massa Mohamed
 			Mohammed Moussa Ousmane Seku Soueloum Soumaila Soumbeila Soungalo Souleymane Sulayman Tiebile Toumani Waly Yaya Yoro
 		}
+		surnames = {
+			Abouta "Al-Sahili" Aya Ba Bagayogo Bagayoko Bastide Bocoum Camara Cisse Coulibaly Dabo Damba Dembele Diabate Diagho Diakite Diallo Diarra Diawara Diop Doumbia Drame Fakoly "ibn Gao" Guindo "ag Hamani" "Al Kaburi" Keita
+			"Ba Konare" Konare Kone Kouyate Maiga "Maiga-Ba" Mariko "Al Massufi" "M'Bodji" Modja "N'Diaye" Niare Oiane Ouologuem Taleb Taya Teguedi Timbo Tolba Toure Tall Tamboura Tireira Tounkara Toure Traore "ibn Umar" Zabo
+		}
 	}
 	female = {
 		names = {
 			Astan Diene Fanta Fatoumata Kadiatou Mah Mariam Mariatou Mintou Nagnouma Nare Rahmatou Ramata Sidibe
 		}
-	}
-	surnames = {
-		Abouta "Al-Sahili" Aya Ba Bagayogo Bagayoko Bastide Bocoum Camara Cisse Coulibaly Dabo Damba Dembele Diabate Diagho Diakite Diallo Diarra Diawara Diop Doumbia Drame Fakoly "ibn Gao" Guindo "ag Hamani" "Al Kaburi" Keita
-		"Ba Konare" Konare Kone Kouyate Maiga "Maiga-Ba" Mariko "Al Massufi" "M'Bodji" Modja "N'Diaye" Niare Oiane Ouologuem Taleb Taya Teguedi Timbo Tolba Toure Tall Tamboura Tireira Tounkara Toure Traore "ibn Umar" Zabo
+		surnames = {
+			Abouta "Al-Sahili" Aya Ba Bagayogo Bagayoko Bastide Bocoum Camara Cisse Coulibaly Dabo Damba Dembele Diabate Diagho Diakite Diallo Diarra Diawara Diop Doumbia Drame Fakoly "bint Gao" Guindo "ag Hamani" "Al Kaburi" Keita
+			"Ba Konare" Konare Kone Kouyate Maiga "Maiga-Ba" Mariko "Al Massufi" "M'Bodji" Modja "N'Diaye" Niare Oiane Ouologuem Taleb Taya Teguedi Timbo Tolba Toure Tall Tamboura Tireira Tounkara Toure Traore "bint Umar" Zabo
+		}
 	}
 	callsigns = { }
 }
@@ -8163,6 +8650,24 @@ UKR = {
 	}
 	callsigns = { Anvil Hammer Fury Arrow Storm Bear "White Lily" Devil Eagle Falcon Fox Snowflake Greasy Guardian Gunman Hawk Hardball Howl Blizzard Husky Ice Killer Steel Iron Skull Striker Thunder Warrior Wardog Vodka }
 }
+#Ruthenia
+RUT = {
+	male = {
+		names = {
+			Andrij Anton Artem Borys Denys Dmytro Fedir Havrylo Henadij Heorhij Hryhorij Ivan Josyp Kazymyr Kostyantyn Kuzma Leontij Maksym Musa Mykola Mykyta Oleh Oleksandr Omelyan Pavlo Pylyp Sava Serhij Stanislav Svyatoslav Trokhym Volodymyr Yaroslav Vitalij Yehor Yukhym Aleksander Alexei Andrei Anton Boris Dmitry Fyodor Gennady Giorgi Grigoriy Igor Ilya Ivan Kirill Konstantin Lavr Leonid Lev Maxim Mikhail Nikita Nikolai Oleg Pavel Pyotr Roman Semyon Sergei Valery Vasily Viktor Vladimir Vladislav Yegor Yevgeny Yuri
+		}
+	}
+	female = {
+		names = {
+			Anastasiya Ayshe Halyna Hanna Ivanna Lina Lyudmyla Nina Olha Olena Oleksandra Kseniya Rayisa Ruslana Tetyana Vladyslava Yevheniya Yuliya Zoya
+		}
+	}
+	surnames = {
+		Antonenko Bilyk Blyznyuk Bondarchuk Borysenko Demchuk Dmytruk Dorosh Hajduk Havrylenko Havrylyuk Hlushko Holub Horbenko Hrytsaj Ivanov Ishchuk Kolisnyk Kostyuchenko Lyashenko Makarenko Mykytyuk Nahornyj Novak Osadchuk Ostapchuk Pavlov Petruk Protsenko Prykhodko Prysyazhnyuk Pylypenko Ruban Semenyuk Sereda Shevchuk Stadnyk Taranenko Tkachuk Tsymbalyuk Vasylyev Velychko Yakovenko Zaporozhets Zayets Alexseyev Antonov Azarov Badanov Brusilov Budyonny Chibisov Denikin Dragomirov Frolov Golivin Grishin Gurko Ivanov Ivannikov Konev Konstantinov Kornilov         Kolchak Kuropatkin Lazarev Makarov Menshikov Nakhimov Nebogatov Nikolaevich Nikitin Ostrovsky Pavlov Putyatin Romanov Rozhestvensky Skobelev Shuvalov Surkov Tukhachevsky Yegorov Yudenich Vorontsov Voroshilov Zavoyko
+
+	}
+	callsigns = { Anvil Hammer Fury Arrow Storm Bear "White Lily" Devil Eagle Falcon Fox Snowflake Greasy Guardian Gunman Hawk Hardball Howl Blizzard Husky Ice Killer Steel Iron Skull Striker Thunder Warrior Wardog Vodka }
+}
 
 # Ukrainian Reichskommissariat
 RKU = {
@@ -8569,7 +9074,7 @@ TTS = {
 }
 
 #Sami
-SMI = { #TODO_Manu: FIX THIS IF NECESSARY
+SMI = {
 	male = {
 		names = {
 			#Sweden

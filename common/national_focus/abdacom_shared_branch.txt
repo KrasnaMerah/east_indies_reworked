@@ -2,6 +2,8 @@
 	id = ABDA_abdacom
 	icon = GFX_focus_ARG_join_the_allies
 
+	text_icon = ABDACOM_focus_style
+
 	x = 0
 	y = 0
 
@@ -380,7 +382,14 @@
 	}
 
 	available = {
-		is_in_faction = yes
+		OR = {
+		      is_in_faction_with = USA
+		      is_in_faction_with = FRA
+		      is_in_faction_with = ENG
+		      is_in_faction_with = AST
+		      is_in_faction_with = HOL
+		      is_in_faction_with = INS
+		}
 		has_war_with = JAP
 		OR = {
 			is_major = yes
@@ -405,6 +414,8 @@
 			set_variable = { ABDA_screen_defence_factor = 0 }
 			set_variable = { ABDA_experience_gain_navy_unit_factor = 0 }
 		}
+		
+		custom_effect_tooltip = ABDA_faction_membership_requirement_tt
 		every_country = {
 			limit = {
 				OR = {
@@ -430,6 +441,8 @@ joint_focus = {
 	icon = GFX_focus_chi_british_cooperation
 	prerequisite = { focus = ABDA_abdacom }
 	relative_position_id = ABDA_abdacom
+
+	text_icon = ENG_focus_style
 
 	x = -2
 	y = 1
@@ -468,6 +481,8 @@ joint_focus = {
 	icon = GFX_focus_chi_reach_out_to_france
 	prerequisite = { focus = ABDA_abdacom }
 	relative_position_id = ABDA_abdacom
+
+	text_icon = FRA_focus_style
 
 	x = 0
 	y = 1
@@ -548,6 +563,8 @@ joint_focus = {
 	prerequisite = { focus = ABDA_abdacom }
 	relative_position_id = ABDA_abdacom
 
+	text_icon = USA_focus_style
+
 	x = 2
 	y = 1
 
@@ -579,6 +596,8 @@ joint_focus = {
 	icon = GFX_goal_fortify_the_westwall
 	prerequisite = { focus = ABDA_fortress_singapore focus = ABDA_corps_expeditionnaire }
 	relative_position_id = ABDA_abdacom
+
+	text_icon = ABDACOM_focus_style
 
 	x = -1
 	y = 2
@@ -660,6 +679,8 @@ joint_focus = {
 	prerequisite = { focus = ABDA_corps_expeditionnaire focus = ABDA_maintain_strategic_flexibility}
 	relative_position_id = ABDA_abdacom
 
+	text_icon = ABDACOM_focus_style
+
 	x = 1
 	y = 2
 
@@ -714,44 +735,46 @@ joint_focus = {
 		}
 		hidden_effect = {
 			if = {
-				limit = { AST = { has_country_flag = abdacom_member } }
-				AST = {
-					random_owned_state = {
-						limit = {
-							is_controlled_by = AST
-							is_core_of = AST
-							free_building_slots = {
-								building = dockyard
-								size > 1
-								include_locked = yes
-							}
+				limit = {
+					tag = AST
+					has_country_flag = abdacom_member
+				}
+				random_owned_state = {
+					limit = {
+						is_controlled_by = AST
+						is_core_of = AST
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
 						}
-						add_building_construction = {
-							type = dockyard
-							level = 2
-							instant_build = yes
-						}
+					}
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
 					}
 				}
 			}
 			if = {
-				limit = { INS = { has_country_flag = abdacom_member } }
-				INS = {
-					random_owned_state = {
-						limit = {
-							is_controlled_by = INS
-							is_core_of = INS
-							free_building_slots = {
-								building = dockyard
-								size > 1
-								include_locked = yes
-							}
+				limit = {
+					tag = INS
+					has_country_flag = abdacom_member
+				}
+				random_owned_state = {
+					limit = {
+						is_controlled_by = INS
+						is_core_of = INS
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
 						}
-						add_building_construction = {
-							type = dockyard
-							level = 2
-							instant_build = yes
-						}
+					}
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
 					}
 				}
 			}
@@ -766,6 +789,8 @@ joint_focus = {
 	icon = GFX_focus_generic_trade_interdiction
 	prerequisite = { focus = ABDA_the_malay_barrier focus = ABDA_develop_naval_infrastructure }
 	relative_position_id = ABDA_abdacom
+
+	text_icon = ABDACOM_focus_style
 
 	x = 0
 	y = 3
@@ -824,6 +849,8 @@ joint_focus = {
 	prerequisite = { focus = ABDA_unified_naval_command }
 	relative_position_id = ABDA_abdacom
 
+	text_icon = ABDACOM_focus_style
+
 	x = -2
 	y = 4
 
@@ -870,6 +897,8 @@ joint_focus = {
 	icon = GFX_SOV_an_oceangoing_navy_ccp_2d_sov_compatibility
 	prerequisite = { focus = ABDA_unified_naval_command }
 	relative_position_id = ABDA_abdacom
+
+	text_icon = ABDACOM_focus_style
 
 	x = 0
 	y = 4
@@ -1011,6 +1040,8 @@ joint_focus = {
 	prerequisite = { focus = ABDA_unified_naval_command }
 	relative_position_id = ABDA_abdacom
 
+	text_icon = ABDACOM_focus_style
+
 	x = 2
 	y = 4
 
@@ -1059,6 +1090,8 @@ joint_focus = {
 	prerequisite = { focus = ABDA_keep_trade_open }
 	prerequisite = { focus = ABDA_ship_a_day_sinking_quotas }
 	relative_position_id = ABDA_abdacom
+
+	text_icon = ABDACOM_focus_style
 
 	x = 0
 	y = 5
