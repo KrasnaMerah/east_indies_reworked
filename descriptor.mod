@@ -1,4 +1,4 @@
-version="1.8 Muntok"
+version="1.8.1. Pangkalpinang"
 tags={
 	"Alternative History"
 	"Events"
@@ -12,5 +12,5 @@ tags={
 	"Indonesia"
 }
 name="Hollandia Historica: East Indies Reworked"
-supported_version="1.19.*"
+supported_version="1.20.*"
 remote_file_id="2898713030"
