@@ -10410,9 +10410,9 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			if = {
 				limit = {
-					NOT = { has_idea = INS_independence_mess }
+					NOT = { has_idea = INS_independence_mess_1 }
 				}
-				add_ideas = INS_independence_mess
+				add_ideas = INS_independence_mess_1
 			}
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -10595,7 +10595,7 @@ focus_tree = {
 			add_stability = -0.05
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
-			remove_ideas = INS_independence_mess
+			remove_ideas = INS_independence_mess_1
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = remove_political_advisor
@@ -12478,9 +12478,9 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			if = {
 				limit = {
-					NOT = { has_idea = INS_independence_mess }
+					NOT = { has_idea = INS_independence_mess_1 }
 				}
-				add_ideas = INS_independence_mess
+				add_ideas = INS_independence_mess_1
 			}
 			hidden_effect = {
 				if = {
@@ -14134,9 +14134,9 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = INS_independence_mess }
+					NOT = { has_idea = INS_independence_mess_1 }
 				}
-				add_ideas = INS_independence_mess
+				add_ideas = INS_independence_mess_1
 			}
 		}
 	}
@@ -14628,11 +14628,11 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					NOT = { has_idea = INS_independence_mess }
+					NOT = { has_idea = INS_independence_mess_1 }
 				}
 			
 				custom_effect_tooltip = generic_skip_one_line_tt
-				add_ideas = INS_independence_mess
+				add_ideas = INS_independence_mess_1
 			}
 			hidden_effect = {
 				if = {
