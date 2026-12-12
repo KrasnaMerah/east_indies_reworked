@@ -1091,6 +1091,46 @@ characters = {
 			}
 		}
 	}
+	
+	INS_wuryaningrat = {
+		name = INS_wuryaningrat
+		portraits = {
+			army = {
+				small = GFX_advisor_INS_wuryaningrat
+			}
+			civilian = {
+				large = GFX_portrait_INS_wuryaningrat
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = INS_wuryaningrat
+			allowed = {
+				original_tag = INS
+			}
+			available = {
+				OR = {
+					has_government = neutrality
+					has_government = fascism
+				}
+				has_completed_focus = INS_the_coup
+				is_subject = no
+			}
+			visible = {
+				has_completed_focus = INS_reinvigorate_the_pfi
+			}
+			traits = {
+				nationalist_intellectual
+			}
+			ai_will_do = {
+				base = 20
+				modifier = {
+					factor = 10
+					has_completed_focus = INS_the_coup
+				}
+			}
+		}
+	}
 
 	#ADVISORS ONLY
 

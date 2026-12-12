@@ -6368,7 +6368,7 @@ focus_tree = {
 		icon = GFX_focus_INS_vocflag
 		
 		relative_position_id = INS_address_malaise
-		x = 47
+		x = 57
 		y = 0
 
 		cost = 5
@@ -10150,7 +10150,7 @@ focus_tree = {
 		mutually_exclusive = { focus = INS_revive_spirit_1926 }
 
 		relative_position_id = INS_discourage_democratic_reforms
-		x = 9
+		x = 19
 		y = 1
 
 		cost = 10
@@ -12232,6 +12232,11 @@ focus_tree = {
 				remove_idea = INS_nationalism_reemergence_2
 				add_idea = INS_nationalism_covert
 			}
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = INS_pakubuwono_x
+			show_ideas_tooltip = INS_hamengkubuwono_eighth
+			show_ideas_tooltip = INS_mangkunegara_seventh
 		}
 	}
 
@@ -12369,12 +12374,17 @@ focus_tree = {
 				remove_idea = INS_nationalism_reemergence_2
 				add_idea = INS_nationalism_rally
 			}
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = INS_sartono
+			show_ideas_tooltip = INS_amir_syarifuddin
+			show_ideas_tooltip = INS_adnan_gani
 		}
 	}
 
 	focus = {
 		id = INS_reunify_pppki
-		icon = GFX_focus_chi_united_front
+		icon = GFX_focus_generic_advisors
 		prerequisite = { focus = INS_convince_partindo }
 
 		relative_position_id = INS_convince_partindo
@@ -12407,6 +12417,7 @@ focus_tree = {
 				idea = INS_pppki
 				days = 365
 			}
+			custom_effect_tooltip = INS_reunify_pppki_tt
 		}
 	}
 
@@ -12479,6 +12490,7 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = INS_sujono
+			show_ideas_tooltip = INS_achmad_subarjo
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
 			JAP = {
@@ -12613,6 +12625,13 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
+			reduce_focus_completion_cost = {
+				focus = { INS_start_drafting_locals }
+				cost = 35
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = PHI_clock_tt
+
 			set_country_flag = INS_becomes_parindra_flag
 			set_politics = {
 				ruling_party = democratic
@@ -12840,10 +12859,9 @@ focus_tree = {
 	}
 
 	focus = {
-		id = INS_the_satria_remains
-		icon = GFX_focus_generic_voting
+		id = INS_remove_wildeschoolen_ordonnantie
+		icon = GFX_focus_generic_education
 		prerequisite = { focus = INS_expel_the_colonials }
-		mutually_exclusive = { focus = INS_the_pandhita_ascends }
 
 		relative_position_id = INS_expel_the_colonials
 		x = -2
@@ -12852,7 +12870,186 @@ focus_tree = {
 		cost = 10
 
 		available = {
+		}
+
+		bypass = {
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 25
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = INS_ki_hajar_dewantara
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			if = {
+				limit = {
+					has_idea = INS_education_elitist
+				}
+				remove_ideas = INS_education_elitist
+			}
+			if = {
+				limit = {
+					has_idea = INS_education_nationalist
+				}
+				remove_ideas = INS_education_nationalist
+			}
+			add_timed_idea = {
+				idea = INS_education_tamansiswa
+				days = 1826
+			}
+		}
+	}
+
+	focus = {
+		id = INS_assure_foreign_industrialists
+		icon = GFX_focus_generic_industrialists
+		prerequisite = { focus = INS_expel_the_colonials }
+
+		relative_position_id = INS_expel_the_colonials
+		x = 2
+		y = 1
+
+		cost = 10
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_stability = -0.05
+			add_political_power = -15
+		}
+	}
+
+	focus = {
+		id = INS_cultivate_rukun_tani
+		icon = GFX_focus_generic_agricultural_subsidies
+		prerequisite = { focus = INS_expel_the_colonials }
+
+		relative_position_id = INS_expel_the_colonials
+		x = 1
+		y = 2
+
+		cost = 10
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}
+			add_stability = 0.1
+			add_political_power = 50
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			if = {
+				limit = {
+					has_idea = INS_education_elitist
+				}
+				remove_ideas = INS_education_elitist
+			}
+			if = {
+				limit = {
+					has_idea = INS_education_nationalist
+				}
+				remove_ideas = INS_education_nationalist
+			}
+			add_timed_idea = {
+				idea = INS_education_tamansiswa
+				days = 1826
+			}
+		}
+	}
+
+	focus = {
+		id = INS_expand_credit_banks
+		icon = GFX_focus_generic_welfare
+		prerequisite = { focus = INS_expel_the_colonials }
+
+		relative_position_id = INS_expel_the_colonials
+		x = -1
+		y = 2
+
+		cost = 10
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		available_if_capitulated = yes
+
+		completion_reward = {
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.1
+			}
+			add_stability = 0.1
+			add_political_power = 50
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			if = {
+				limit = {
+					has_idea = INS_education_elitist
+				}
+				remove_ideas = INS_education_elitist
+			}
+			if = {
+				limit = {
+					has_idea = INS_education_nationalist
+				}
+				remove_ideas = INS_education_nationalist
+			}
+			add_timed_idea = {
+				idea = INS_education_tamansiswa
+				days = 1826
+			}
+		}
+	}
+
+	focus = {
+		id = INS_the_satria_remains
+		icon = GFX_focus_generic_voting
+		prerequisite = { focus = INS_expel_the_colonials }
+
+		relative_position_id = INS_expel_the_colonials
+		x = -4
+		y = 1
+
+		cost = 10
+
+		available = {
+			NOT = {
+				has_completed_focus = INS_the_pandhita_ascends
+			}
 			democratic > 0.3
+			OR = {
+				has_country_leader = {
+					character = INS_dr_sutomo
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = INS_mohammad_husni_thamrin
+					ruling_only = yes
+				}
+			}
 		}
 
 		bypass = {
@@ -12867,16 +13064,9 @@ focus_tree = {
 			}
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
-			add_tech_bonus = {
-				name = INS_the_satria_remains
-				bonus = 0.5
-				uses = 2
-				category = industry
-			}
-			
-			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = available_political_advisor
 			show_ideas_tooltip = INS_cipto_mangunkusumo
+			show_ideas_tooltip = INS_ernest_douwes_dekker
 			hidden_effect = {
 				INS = {
 					INS_cipto_mangunkusumo = {
@@ -12894,18 +13084,30 @@ focus_tree = {
 
 	focus = {
 		id = INS_the_pandhita_ascends
-		icon = GFX_focus_generic_university_3
+		icon = GFX_focus_generic_monarchy_2
 		prerequisite = { focus = INS_expel_the_colonials }
-		mutually_exclusive = { focus = INS_the_satria_remains }
 
 		relative_position_id = INS_expel_the_colonials
-		x = 2
+		x = 4
 		y = 1
 
 		cost = 10
 
 		available = {
-			democratic > 0.3
+			NOT = {
+				has_completed_focus = INS_the_satria_remains
+			}
+			neutrality > 0.3
+			OR = {
+				has_country_leader = {
+					character = INS_dr_sutomo
+					ruling_only = yes
+				}
+				has_country_leader = {
+					character = INS_wuryaningrat
+					ruling_only = yes
+				}
+			}
 		}
 
 		bypass = {
@@ -12916,7 +13118,7 @@ focus_tree = {
 		completion_reward = {
 			add_popularity = {
 				ideology = neutrality
-				popularity = 0.05
+				popularity = 0.1
 			}
 			add_stability = 0.1
 			add_political_power = 50
@@ -15060,6 +15262,13 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
+			reduce_focus_completion_cost = {
+				focus = { INS_start_drafting_locals }
+				cost = 35
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = PHI_clock_tt
+
 			set_country_flag = INS_becomes_pki_flag
 			set_politics = {
 				ruling_party = communism
@@ -15885,7 +16094,7 @@ focus_tree = {
 
 	focus = {
 		id = INS_reappropriation
-		icon = GFX_goal_generic_neutrality_focus
+		icon = GFX_focus_generic_expropriate_industrialist
 		prerequisite = { focus = INS_break_the_chains }
 		
 		relative_position_id = INS_break_the_chains
@@ -16166,7 +16375,9 @@ focus_tree = {
 
 		available = {
 			has_government = communism
-			is_in_faction = yes
+			NOT = {
+				has_completed_focus = INS_maintain_bakuninist_tendencies
+			}
 		}
 
 		completion_reward = {
@@ -16208,7 +16419,9 @@ focus_tree = {
 
 		available = {
 			has_government = communism
-			is_in_faction = yes
+			NOT = {
+				has_completed_focus = INS_complete_the_bolshevikization
+			}
 		}
 
 		completion_reward = {
@@ -19892,6 +20105,10 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_ideas = HOL_expand_the_colonial_army
 
+			#custom_effect_tooltip = generic_skip_one_line_tt
+			#custom_effect_tooltip = available_political_advisor
+			#show_ideas_tooltip = WPG_silas_papare
+
 			custom_effect_tooltip = generic_skip_one_line_tt
 			if = {
 				limit = {
@@ -20172,6 +20389,9 @@ focus_tree = {
 		y = 1
 
 		available = {
+			any_owned_state = {
+				is_fully_controlled_by = ROOT
+			}
 			has_legitimacy > 65
 			OR = {
 				AND = {
