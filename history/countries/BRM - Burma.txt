@@ -42,6 +42,7 @@ recruit_character = BRM_aung_san
 recruit_character = BRM_u_saw
 recruit_character = BRM_u_nu
 recruit_character = BRM_myat_phaya_lat
+recruit_character = BRM_ne_win
 
 1939.1.1 = {
 	#generic focuses

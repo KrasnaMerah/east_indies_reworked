@@ -1,4 +1,4 @@
-version="1.8.1 Pangkalpinang"
+version="1.8.1. Pangkalpinang"
 tags={
 	"Alternative History"
 	"Events"

@@ -970,13 +970,19 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 		custom_trigger_tooltip = {
 			tooltip = RULE_ALLOW_RELEASE_NATIONS_NOT_INDONESIA_TOOLTIP
 			NOT = { 
-				FROM = { tag = KLM }
-				FROM = { tag = KUT }
 				FROM = { tag = ATJ }
+				FROM = { tag = SSI }
+				FROM = { tag = JVA }
+				FROM = { tag = POK }
+				FROM = { tag = KUT }
+				FROM = { tag = BLI }
 				FROM = { tag = EIS }
 				FROM = { tag = WPG }
+				FROM = { tag = MNH }
+				FROM = { tag = GOW }
 				FROM = { tag = MLK }
-				FROM = { tag = TML }   
+				FROM = { tag = TNE }
+				FROM = { tag = TML }
 			}
 		}
 	}
@@ -994,23 +1000,35 @@ DIPLOMACY_RELEASE_NATION_ENABLE_TRIGGER = {
 				}
 			}
 			OR = {
-				FROM = { tag = KLM }
-				FROM = { tag = KUT }
 				FROM = { tag = ATJ }
+				FROM = { tag = SSI }
+				FROM = { tag = JVA }
+				FROM = { tag = POK }
+				FROM = { tag = KUT }
+				FROM = { tag = BLI }
 				FROM = { tag = EIS }
 				FROM = { tag = WPG }
+				FROM = { tag = MNH }
+				FROM = { tag = GOW }
 				FROM = { tag = MLK }
+				FROM = { tag = TNE }
 				FROM = { tag = TML }
 			}
 		}
 		custom_trigger_tooltip = {
 			tooltip = RULE_ALLOW_RELEASE_NATIONS_NOT_INDIES_TOOLTIP
-			NOT = { FROM = { tag = KLM } }
+			NOT = { FROM = { tag = POK } }
 			NOT = { FROM = { tag = KUT } }
 			NOT = { FROM = { tag = ATJ } }
+			NOT = { FROM = { tag = SSI } }
+			NOT = { FROM = { tag = JVA } }
+			NOT = { FROM = { tag = BLI } }
 			NOT = { FROM = { tag = EIS } }
 			NOT = { FROM = { tag = WPG } }
 			NOT = { FROM = { tag = MLK } }
+			NOT = { FROM = { tag = TNE } }
+			NOT = { FROM = { tag = MNH } }
+			NOT = { FROM = { tag = GOW } }
 			NOT = { FROM = { tag = TML } }
 		}
 	}
@@ -1612,6 +1630,16 @@ DIPLOMACY_LEAVE_FACTION_ENABLE_TRIGGER = {
 			always = no
 		}
 	}
+	if = {
+		limit = {
+			tag = ROM
+			has_idea = ROM_treaty_of_moscow
+		}
+		custom_trigger_tooltip = {
+			tooltip = ROM_treaty_of_moscow_tt
+			always = no
+		}
+	}
 }
  DIPLOMACY_ASSUME_FACTION_LEADERSHIP_ENABLE_TRIGGER = {
 	if = {
@@ -1638,6 +1666,21 @@ DIPLOMACY_KICK_FROM_FACTION_ENABLE_TRIGGER = {
 		custom_trigger_tooltip = {
 			tooltip = RULE_KICK_FROM_FACTION_BLOCKED_TOOLTIP
 			always = no
+		}
+	}
+}
+DIPLOMACY_RECALL_VOLUNTEERS_ENABLE_TRIGGER = {
+	if = {
+		limit = {
+			has_game_rule = {
+				rule = allow_volunteers
+				option = ALWAYS_FREE
+			}
+		}
+		if = {
+			limit = {
+				has_volunteers = from
+			}
 		}
 	}
 }

@@ -874,6 +874,27 @@ spriteTypes = {
 		texturefile = "gfx/leaders/ROM/Portrait_Romania_Octavian_Goga.dds"
 	}
 
+	#TTBE
+	spriteType = {
+		name = "GFX_portrait_ROM_gheorghe_tatarescu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_gheorghe_tatarescu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ROM_corneliu_codreanu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_corneliu_codreanu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ROM_petre_barbureanu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_petre_barbureanu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ROM_vasile_atanasiu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_vasile_atanasiu.dds"
+	}
+
 
 	#Czechoslovakia
 
@@ -1569,6 +1590,26 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/idea_LIT_antanas_gustaitis.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_portrait_LIT_antanas_snieskus"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_antanas_snieskus.dds"
+	}	
+	
+	SpriteType = {
+		name = "GFX_portrait_LIT_augustinas_voldemaras"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_augustinas_voldemaras.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_LIT_kazys_grinius"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_kazys_grinius.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_LIT_karl_gero_von_urach"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_karl_gero_von_urach.dds"
+	}
+
 	spriteType = {
 		name = "GFX_portrait_holland_hendrikus_colijn"
 		texturefile = "gfx/leaders/HOL/portrait_hol_hendrikus_colijn.dds"
@@ -1619,6 +1660,16 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/idea_LAT_fricis_menders.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_portrait_LAT_augusts_kirhensteins"
+		texturefile = "gfx/leaders/LAT/portrait_LAT_augusts_kirhensteins.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_LAT_gustavs_celmins"
+		texturefile = "gfx/leaders/LAT/portrait_LAT_gustavs_celmins.dds"
+	}
+
 	spriteType = {
 		name = "GFX_Portrait_estonia_konstantin_pats"
 		texturefile = "gfx/leaders/EST/portrait_est_konstantin_pats.dds"
@@ -1627,6 +1678,21 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_Portrait_estonia_konstantin_pats_small"
 		texturefile = "gfx/interface/ideas/idea_EST_konstantin_pats.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_EST_artur_sirk"
+		texturefile = "gfx/leaders/EST/portrait_EST_artur_sirk.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_EST_johannes_kabin"
+		texturefile = "gfx/leaders/EST/portrait_EST_johannes_kabin.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_EST_jaan_tonisson"
+		texturefile = "gfx/leaders/EST/portrait_EST_jaan_tonisson.dds"
 	}
 
 	spriteType = {
@@ -3211,6 +3277,11 @@ spriteTypes = {
 
 	spriteType = {
 		name = GFX_portrait_AUS_karl_eglseer_small
+		texturefile = "gfx/interface/ideas/idea_europe_generic_land_2.dds"
+	}
+
+	spriteType = {	#PfoT only - should never show up
+		name = GFX_portrait_AUS_alfred_klahr_small
 		texturefile = "gfx/interface/ideas/idea_europe_generic_land_2.dds"
 	}
 
@@ -6043,7 +6114,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_Reza_Shah_Pahlavi
+		name = GFX_portrait_PER_reza_shah_pahlavi
 		texturefile = "gfx/leaders/PER/Portrait_Iran_Reza_Shah_Pahlavi.dds"
 	}
 
@@ -6430,6 +6501,26 @@ spriteTypes = {
 	spriteType = {
 		name = GFX_portrait_SIK_chiang_yufen_small
 		texturefile = "gfx/interface/ideas/idea_asia_generic_land_3.dds"
+	}
+
+	spriteType = {
+		name = GFX_portrait_XSM_han_youwen
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
+	}
+
+	spriteType = {
+		name = GFX_portrait_XSM_han_youwen_small
+		texturefile = "gfx/interface/ideas/idea_asia_generic_land_2.dds"
+	}
+
+	spriteType = {
+		name = GFX_portrait_XSM_han_yimu
+		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_1.dds"
+	}
+
+	spriteType = {
+		name = GFX_portrait_XSM_han_yimu_small
+		texturefile = "gfx/interface/ideas/idea_asia_generic_land_1.dds"
 	}
 
 	spriteType = {
@@ -8839,13 +8930,13 @@ spriteTypes = {
 	}
 
 
- ######  ########    ###    
-##    ## ##         ## ##   
-##       ##        ##   ##  
- ######  ######   ##     ## 
-      ## ##       ######### 
-##    ## ##       ##     ## 
- ######  ######## ##     ## 
+##    ##  ######  ##    ##  ######  
+###   ## ##    ## ###   ## ##    ## 
+####  ## ##       ####  ## ##       
+## ## ## ##       ## ## ##  ######  
+##  #### ##       ##  ####       ## 
+##   ### ##    ## ##   ### ##    ## 
+##    ##  ######  ##    ##  ######  
 
 	## JAP ##
 	spriteType = {

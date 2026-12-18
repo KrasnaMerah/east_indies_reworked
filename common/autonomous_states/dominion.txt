@@ -9,7 +9,7 @@ autonomy_state = {
 		desc = "RULE_DESC_IS_A_SUBJECT"
 	
 		can_not_declare_war = yes
-		can_decline_call_to_war = no
+		can_decline_call_to_war = yes
 		can_be_spymaster = yes
 	}
 	
@@ -28,6 +28,40 @@ autonomy_state = {
 			has_dlc = "Graveyard of Empires"
 			original_tag = RAJ
 			has_completed_focus = RAJ_red_in_the_shadows
+			add = 10
+		}
+		modifier = {
+			original_tag = CAN
+			OR = {
+				has_completed_focus = CAN_burn_the_royal_portraits
+				has_completed_focus = CAN_swastika_clubs
+			}
+			add = 10
+		}
+		modifier = {
+			original_tag = SAF
+			OR = {
+				has_completed_focus = SAF_empower_the_workers
+				has_completed_focus = SAF_support_the_afrikaner_broederbond
+			}
+			add = 10
+		}
+		modifier = {
+			original_tag = NZL
+			OR = {
+				has_completed_focus = NZL_the_lee_affair
+				has_completed_focus = NZL_in_the_darkness
+			}
+			add = 10
+		}
+		modifier = {
+			original_tag = RAJ
+			date > 1947.7.1
+			NOT = { has_completed_focus = RAJ_his_majestys_loyal_government }
+			add = 10
+		}
+		modifier = {
+			IRQ_PER_should_seek_independence = yes
 			add = 10
 		}
 	}
@@ -71,10 +105,21 @@ autonomy_state = {
 			limit = {
 				original_tag = AST
 			}
-			OR = {
-				has_completed_focus = AST_adopt_westminster
-				has_completed_focus = AST_abandon_the_westminster_system
-				has_completed_focus = AST_sever_ties_with_uk
+			IF = {
+				limit = {
+					has_dlc = "Thunder at Our Gates"
+				}
+				OR = {
+					has_completed_focus = AST_ratify_westminster_adoption_act
+					has_completed_focus = AST_refuse_british_wars
+				}
+			}
+			ELSE = {
+				OR = {
+					has_completed_focus = AST_adopt_westminster
+					has_completed_focus = AST_abandon_the_westminster_system
+					has_completed_focus = AST_sever_ties_with_uk
+				}
 			}
 		}
 		if = {
@@ -97,13 +142,13 @@ autonomy_state = {
 			limit = {
 				original_tag = RAJ
 				has_dlc = "Graveyard of Empires"
+				NOT = { has_completed_focus = RAJ_his_majestys_loyal_government }
 			}
 
 			OR = {
 				has_completed_focus = RAJ_a_secular_state
 				has_completed_focus = RAJ_united_bengal
 				has_completed_focus = RAJ_eastern_pakistan
-				has_completed_focus = RAJ_red_in_the_shadows
 			}
 		}
 		if = {
@@ -135,6 +180,9 @@ autonomy_state = {
 				NOT = {
 					is_subject_of = HOL
 				}
+			}
+			NOT = {
+				has_idea = idea_INS_netherlands_most_precious_jewel
 			}
 		}
 		if = {

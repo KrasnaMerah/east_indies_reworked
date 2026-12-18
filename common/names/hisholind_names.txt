@@ -30,6 +30,17 @@ INS = {
 	callsigns = { }
 }
 
+INO = {
+	male = {
+		names = { Abdul Agung Agus Ali "Anak Agung" Andika Azwar Bambang Bima Bimo Budi Budiman Cahyo Dahlan Darmadi Darman Dewa Dipo Djoko Dono Edhie Edi Fauzi Gatot Hadi Handoko Handoyo Hartono Henk Ida Jiwahil Joko Jono Jumadi Kartono Karyono Kasman Kuncoro Margono Martono Misbach Misbakhun Mulyadi Mulyono Mustafa Paiman Paimin "Petrus Kanisius" Prabowo Pramono Poniman Rahmad Rahmadi Rasmadi Rudini Sakirman Santoso Sarjono Sigit Siswondo Siswono Subagyo Subianto Subroto Sucipto Sudarto Sudrajat Sugeng Sugito Sugiyo Suhario Sukiman Sukimin Sumargo Sumarno Supardi Suparno Suprapto Suratman Surendra Surono Suryadi Sutarto Sutrisno Suwandi Suwarno Suyanto Suyatno Tarsiman Taryono Teuku Tirto Waluyo Wibowo Widji Wiranto Wiratno Zaini }
+	}
+	female = {
+		names = { Diah Kartini Maharani Maimunah Mulyani Rahayu Siti Sri Sulastri Yovita }
+	}
+	surnames = { Bowo Darmono Ngantung Nuryadi Sadikin Sosroatmodjo Subianto Suhartono Sukardi Permatasari Widodo Wibowo Thukul Gunawan Haryanto Suprianto Sabara Abubakar "Bagus Oka" "Bagus Mantra" }
+	callsigns = { }
+}
+
 JVA = {
 	male = {
 		names = { Agus Andika Bambang Bima Bimo Budi Budiman Cahyo Cahyono Darmadi Darman Djoko Dono Edhie Edi Gatot Gunawan Hadi Handoko Handoyo Hartono Haryanto Jiwahil Joko Jono Jumadi Kartono Karyono Kasman Kuncoro Margono Martono Mulyadi Mulyono Paiman Paimin Prabowo Pramono Pranoto Poniman Putra Rahmad Rahmadi Rasmadi Rudini Sakirman Santoso Sarjono Setiawan Setiyanto Setiyono Sigit Siswondo Siswono Subagyo Subianto Subroto Sudarto Sudrajat Sugeng Sugiyo Suhario Sukiman Sukimin Sumargo Sumarno Suparno Suprapto Suratman Surendra Surono Sutarto Sutrisno Suwandi Suwarno Tarsiman Taryono Waluyo Wibowo Wiji Wiranto Wiratno }
@@ -165,13 +176,13 @@ GOW = {
 
 TNE = {
 	male = {
-		names = { Bodewin Chris Frans Karel Johannes Jonas Matheos Marcus Peter Philo Richard Sebastian }
+		names = { Ahmad Gilang Jusuf Kahar Komarudin Lerby Munafri Nani Rachmad Yunus }
 	}
 	female = {
 		names = { Afrida Sherly Vina }
 	}
 	surnames = {
-		Armaiyn Latuconsina Latuharhary Latuihamallo Latumahina Leimena Manusama Ngato Papilaya Pattimura Pelmelay Rehatta Ralahalu Sitanala Soumeru Soumokil Tahalea Tiahahu Tuasalamony Tutuhatunewa Tutupoly Wattimena Yosan }
+		Armaiyn Latuconsina Latuharhary Latuihamallo Latumahina Leimena Manusama Ngato Papilaya Pattimura Pelmelay Rehatta Ralahalu Sitanala Soumeru Soumokil Tahalea Tiahahu Tuasalamony Tutuhatunewa Tutupoly Wattimena Watubun Yosan }
 	callsigns = { "The Black Devil" "Djago" "Elang" "Godham" "Kasuari" "Liger" "Kilat" "Kolibri" "Kondor" "Mandar" "Manguni" "Martin" "Mohawk" "Raider" }
 }
 
@@ -183,14 +194,14 @@ MLK = {
 		names = { Gervasia Jakomina Kalsum Kezia Maria Martha Martina Monika Vina }
 	}
 	surnames = {
-		Anakotta Armaiyn Latuconsina Latuharhary Latuihamallo Latumahina Leimena Manusama Mapetung Metiaman Ngosiem Notanubun Papilaya Pattimura Patty Pelmelay Rehatta Ralahalu Sitanala Solissa Soumeru Soumokil Tahalea Tahija Talapessy Tiahahu Tuasalamony Tulalessy Tutuhatunewa Tutupoly Wattimena Yosan }
+		Anakotta Armaiyn Latuconsina Latuharhary Latuihamallo Latumahina Leimena Manusama Mapetung Metiaman Ngosiem Notanubun Papilaya Pattimura Patty Pelmelay Rehatta Ralahalu Sitanala Solissa Soumeru Soumokil Tahalea Tahija Talapessy Tiahahu Tuasalamony Tulalessy Tutuhatunewa Tutupoly Wattimena Watubun Yosan }
 	callsigns = { "The Black Devil" "Djago" "Elang" "Godham" "Kasuari" "Liger" "Kilat" "Kolibri" "Kondor" "Mandar" "Manguni" "Martin" "Mohawk" "Raider" }
 }
 
 WPG = {
 	male = {
 		names = {
-			Abba Adrian Alexander Barnabas Benkato Boaz Bob Briand Corinus Cristian David Delvin Dominggus Elion Erol Felix Francis Frans Freddy Gerald Hendrikus Herman Imanuel Izak Jacob Johannes Julius Kristian Lukas Marco Markus Marthen Matius Michael Moses Nehemia Nero Nicolaas Patrick Paulus Petrus Seth Silas Simon Stefanus Terens Titus Willem Yairus Yakobus Yohanes Yorrys Yosia Yustinus
+			Abba Adrian Alexander Barnabas Benkato Boaz Bob Briand Corinus Cristian David Delvin Dominggus Elion Erol Felix Filep Francis Frans Freddy Gerald Hendrikus Herman Imanuel Izak Jacob Johannes Julius Kristian Lukas Marco Markus Marthen Matius Michael Moses Natalius Nehemia Nero Nicolaas Novison Patrick Paulus Petrus Seth Silas Simon Stefanus Terens Titus Willem Yairus Yakobus Yohanes Yorrys Yosia Yustinus
 		}
 	}
 	female = {
@@ -199,7 +210,7 @@ WPG = {
 		}
 	}
 	surnames = {
-		Aiboy Aizue Alomang Bai Banggai Bina Boekorsjom Bonai Dekker Egerton Enembe Fakdawer Ferre Gene Genia Haluk Heynatz Iba Ijie Imbiri Indey Jouwe Kaisiepo Kandaimu Kapiyau Karubuy Keiya Kidu Komboy Kompaon Korwa Krey Lam Laws Mandacan Moiwend Numberi Onde Papare Pekei Pigome Pini Prai Puhiri Raweyai Rumbewas Rumkorem Solossa Somare Soselisa Suebu Tabuni Temongmere Toua Warijo Waterpauw Webiser Wospakrik
+		Aiboy Aizue Alomang Bai Banggai Bina Boekorsjom Bonai Dekker Egerton Enembe Fakdawer Ferre Gene Genia Haluk Heynatz Iba Ijie Imbiri Indey Jouwe Kaisiepo Kandaimu Kapiyau Karubuy Keiya Kidu Komboy Kompaon Korwa Krey Lam Laws Mandacan Moiwend Numberi Onde Papare Pekei Pigai Pigome Pini Prai Puhiri Raweyai Rumbewas Rumkorem Solossa Somare Soselisa Suebu Tabuni Temongmere Toua Wamafma Warijo Waterpauw Webiser Wospakrik
 	}
 	callsigns = {  "The Black Devil" "Djago" "Elang" "Godham" "Kasuari" "Liger" "Kilat" "Kolibri" "Kondor" "Mandar" "Manguni" "Martin" "Mohawk" "Raider" }
 }
