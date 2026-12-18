@@ -1325,15 +1325,39 @@ ROM_ai_behavior = {
 		desc = "RULE_OPTION_DEMOCRATIC_ROM_AI_DESC"
 	}
 	option = {
+		required_dlc = "To The Bitter End"
+		name = DEMOCRATIC_ALT
+		text = "RULE_OPTION_DEMOCRATIC_ALT_ROM_AI"
+		desc = "RULE_OPTION_DEMOCRATIC_ALT_ROM_AI_DESC"
+	}
+	option = {
 		name = COMMUNIST
 		text = "RULE_OPTION_COMMUNIST"
 		desc = "RULE_COMMUNIST_ROM_AI_DESC"
+	}
+	option = {
+		required_dlc = "To The Bitter End"
+		name = COMMUNIST_ALT
+		text = "RULE_OPTION_INDEPENDENT_COMMUNIST"
+		desc = "RULE_COMMUNIST_ALT_ROM_AI_DESC"
 	}
 	option = {
 		name = FASCIST_HISTORICAL
 		text = "RULE_OPTION_FASCIST_HISTORICAL"
 		desc = "RULE_FASCIST_ROM_AI_DESC"
 		allow_achievements = yes
+	}
+	option = {
+		required_dlc = "To The Bitter End"
+		name = FASCIST_CODREANU
+		text = "RULE_OPTION_FASCIST_CODREANU"
+		desc = "RULE_OPTION_FASCIST_CODREANU_DESC"
+	}
+	option = {
+		required_dlc = "To The Bitter End"
+		name = MONARCHIST_RELAX
+		text = "RULE_OPTION_MONARCHIST_RELAX"
+		desc = "RULE_OPTION_MONARCHIST_RELAX_DESC"
 	}
 	option = {
 		name = RANDOM

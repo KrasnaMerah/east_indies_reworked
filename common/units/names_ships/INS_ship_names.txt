@@ -13,7 +13,7 @@ INS_CV_HISTORICAL = {
 	fallback_name = "KRI 1%d"		
 
 	unique = { #use major islands since Indonesian Presidents hasn't existed yet in 1930s
-		"Jawa" "Sumatra" "Kalimantan" "Sulawesi" "Irian" "Bali" "Bangka" "Halmahera" "Madura" "Lombok" "Seram"
+		"Jawa" "Sumatra" "Kalimantan" "Sulawesi" "Irian" "Bali" "Bangka" "Halmahera" "Madura" "Flores" "Seram" "Halmahera"
 	}
 }
 
@@ -31,9 +31,7 @@ INS_DD_HISTORICAL = {
 	fallback_name = "Torpedobootjager %d"					
 
 	unique = {											
-		"Piet Hein" "Eversten" "Van Ghent" "Kortenaer" "Van Galen" "Witte de With" "Banckert" "Van Nes" "Gerard Callenburgh" "Isaac Sweers" "Tjerk Hiddes" "Philips van Almonde"
-		"Campbelltown" "Marnix" "Holland" "Zeeland" "Noord-Brabant" "Gelderland" "Friesland" "Groningen" "Limburg" "Overijssel" "Drenthe" "Utrecht" "Rotterdam" "Amsterdam"
-		"Wolf" "Fret" "Bulhond" "Jakhals" "Hermelijn" "Lynx" "Vos" "Panter" 
+		"Piet Hein" "Eversten" "Van Ghent" "Kortenaer" "Van Galen" "Witte de With" "Banckert" "Van Nes" "Gerard Callenburgh" "Isaac Sweers" "Tjerk Hiddes" "Philips van Almonde" "Campbelltown" "Marnix" "Holland" "Zeeland" "Noord-Brabant" "Gelderland" "Friesland" "Groningen" "Limburg" "Overijssel" "Drenthe" "Utrecht" "Rotterdam" "Amsterdam" "Wolf" "Fret" "Bulhond" "Jakhals" "Hermelijn" "Lynx" "Vos" "Panter" 
 	}
 }
 
@@ -143,8 +141,7 @@ INS_RIVERS = {
 	prefix = "KRI "
 
 	unique = { #Major Rivers
-		"Kapuas" "Musi" "Bengawan Solo" "Ciliwung" "Brantas" "Progo" "Serayu" "Batang Hari" "Kampar" "Barito" "Rokan" "Tulangbawang" "Deli" "Cisadane" "Citarum" "Opak" 
-		"Kahayan" "Mahakam" "Kayan" "Digul" "Mamberamo"
+		"Kapuas" "Mamberamo" "Barito" "Mahakam" "Digul" "Batang Hari" "Musi" "Pulau" "Kahayan" "Mendawai" "Bengawan Solo" "Bian" "Kayan" "Kuantan" "Barumun" "Kampar" "Maro" "Momats" "Siak" "Rokan" "Toru" "Seruyan" "Sampara" "Kamundan" "Brantas" "Citarum" "Citanduy" "Cimanuk" "Ketahun" "Sekampung" "Jamboaye" "Ciliwung" "Progo" "Serayu" "Tulangbawang" "Deli" "Katingan" "Kendilo" "Sambas" "Melawi" "Mentaya" "Sebangau" "Martapura" "Unir" "Konaweha" "Lasolo" "Lariang" "Karama" "Ayung" "Aesesa" "Cibuni"
 	}
 }
 
@@ -160,8 +157,7 @@ INS_VOLCANOES = {
 	prefix = "KRI "
 
 	unique = { #Volcanoes with VEI from 2 to 4
-		"Merapi" "Merbabu" "Marapi" "Leuser" "Kerinci" "Sinabung" "Dempo" "Semeru" "Slamet" "Sumbing" "Sindoro" "Lawu" "Rinjani" "Raung" "Bromo" 
-		"Tangkuban Parahu" "Salak" "Arjuno" "Batur" "Lokon"
+		"Merapi" "Merbabu" "Marapi" "Leuser" "Kerinci" "Sinabung" "Dempo" "Semeru" "Slamet" "Sumbing" "Sindoro" "Lawu" "Rinjani" "Raung" "Bromo" "Tangkuban Parahu" "Salak" "Arjuno" "Batur" "Lokon"
 	}
 }
 
@@ -178,8 +174,7 @@ INS_SUBMARINES = {
 	fallback_name = "KRI 4%d"
 	
 	unique = { #Wayang-themed weapons
-		"Nagapasa" "Ardadedali" "Alugoro" "Cakra" "Nanggala" "Gada" "Pancanaka" "Bargawasta" "Rujakpala" "Wasawisakti" "Gandiwa" "Pasupati" "Kuntajaya" "Baskara"
-		"Ardhadedali" "Naracabala" "Kalanada" "Chandranila" "Sangkali" "Pulanggeni" "Bargawa"
+		"Nagapasa" "Ardadedali" "Alugoro" "Cakra" "Nanggala" "Gada" "Pancanaka" "Bargawasta" "Rujakpala" "Wasawisakti" "Gandiwa" "Pasupati" "Kuntajaya" "Baskara" "Ardhadedali" "Naracabala" "Kalanada" "Chandranila" "Sangkali" "Pulanggeni" "Bargawa"
 	}
 }
 
@@ -196,8 +191,7 @@ INS_HEROES = {
 	fallback_name = "KRI 2%d"					
 
 	unique = { #National Heroes, cutting the post-1930s national heroes
-		"Diponegoro" "Sultan Hasanuddin" "Iskandar Muda" "Fatahillah" "Malahayati" "Lembu Nala" "Kapitan Pattimura" "Antasari" 
-		"Untung Suropati" "Sultan Nuku" "Lambung Mangkurat" "Cut Nyak Dien" "Thaha Syaifudin" "Imam Bonjol" "Teuku Umar"
+		"Diponegoro" "Sultan Hasanuddin" "Iskandar Muda" "Fatahillah" "Malahayati" "Lembu Nala" "Kapitan Pattimura" "Antasari" "Untung Suropati" "Sultan Nuku" "Lambung Mangkurat" "Cut Nyak Dien" "Thaha Syaifudin" "Imam Bonjol" "Teuku Umar" "Kartini"
 	}
 }
 
@@ -214,7 +208,6 @@ INS_CRUISERS = {
 	fallback_name = "KRI 3%d"
 
 	unique = { #tradional_weapons and animals
-		"Mandau" "Rencong" "Badik" "Keris" "Todak" "Hiu" "Layang" "Lemadang" "Pandrong" "Sura" "Clurit" "Kujang" "Beladau" "Alamang" "Parang" "Siwar" "Surik" 
-		"Terapang" "Sampari" "Tombak" "Halasan" "Badau" "Selawaku" "Ajak" "Andau" "Singa" "Tongkak" "Kakap" "Kerapu" "Tongkol" "Barakuda" "Boa" "Welang"
+		"Mandau" "Rencong" "Badik" "Keris" "Todak" "Hiu" "Layang" "Lemadang" "Pandrong" "Sura" "Clurit" "Kujang" "Beladau" "Alamang" "Parang" "Siwar" "Surik" "Terapang" "Sampari" "Tombak" "Halasan" "Badau" "Selawaku" "Ajak" "Andau" "Singa" "Tongkak" "Kakap" "Kerapu" "Tongkol" "Barakuda" "Boa" "Welang"
 	}
 }

@@ -14,10 +14,7 @@ form_scandinavia_category = {
 	picture = GFX_decision_cat_generic_scandinavia
 
 	allowed = {
-		OR = {
-			has_dlc = "Waking the Tiger"
-			has_dlc = "Arms Against Tyranny"
-		}
+		has_dlc = "Arms Against Tyranny"
 	}
 }
 
@@ -28,10 +25,7 @@ form_nordic_league_category = {
 	picture = GFX_decision_cat_generic_nordic_league
 
 	allowed = {
-		OR = {
-			has_dlc = "Waking the Tiger"
-			has_dlc = "Arms Against Tyranny"
-		}
+		has_dlc = "Arms Against Tyranny"
 	}
 }
 
@@ -297,6 +291,17 @@ form_rattanakosin_kingdom_category = {
 	}
 }
 
+form_pan_tai_empire_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_generic_rattanakosin_kingdom
+
+	allowed = {
+		original_tag = SIA
+	}
+}
+
 form_indochina_category = {
 
 	icon = generic_formable_nations
@@ -396,6 +401,13 @@ form_turkestan_category = {
 	picture = GFX_decision_cat_picture_form_turan
 }
 
+reform_the_samanid_empire_category = {
+
+	icon = generic_formable_nations
+
+	picture = GFX_decision_cat_generic_persian_empire 
+}
+
 form_mountainous_republic_category = {
 
 	icon = generic_formable_nations
@@ -487,7 +499,13 @@ greater_italy_category = {
 	picture = GFX_decision_cat_picture_greater_italy
 	
 	allowed = {
-		
+		original_tag = ITA # Italy
+	}
+	visible = {
+		NOT = {
+			has_global_flag = greater_italy_flag
+			has_completed_focus = ITA_mare_nostrum_bba	#Mutually exclusive
+		}
 	}
 }
 
@@ -649,6 +667,7 @@ greater_mongolia_category = {
 			original_tag = MEN # Mengkukuo
 			original_tag = KUM # Kumul Khanate
 			original_tag = KAL # Kalmykia 
+			original_tag = AFG # Only if they've done a specific focus 
 		}
 	}
 }
@@ -734,5 +753,53 @@ form_maphilindo_category = {
 			}
 			original_tag = INS
 		}
+	}
+}
+
+form_dacia_category = {
+
+	icon = generic_formable_nations
+	picture = GFX_decision_cat_picture_dacia
+
+	allowed = {
+		OR = {
+			original_tag = ROM # Romania
+			original_tag = MOL
+			original_tag = TRA
+		}
+		has_dlc = "To The Bitter End"
+	}
+	visible = {
+		if = {
+			limit = {
+				original_tag = ROM
+			}
+			has_completed_focus = ROM_reclaim_the_kingdom_dacia
+		}
+	}
+}
+
+AST_australia_formables_category = {
+	icon = generic_formable_nations
+
+	visible_when_empty = no
+
+	allowed = {
+		OR = {
+			original_tag = AST
+			original_tag = NZL
+		}
+		has_dlc = "Thunder at Our Gates"
+	}
+}
+
+ROM_romania_formables_category = {
+	icon = generic_formable_nations
+
+	visible_when_empty = no
+
+	allowed = {
+		original_tag = ROM
+		has_dlc = "To The Bitter End"
 	}
 }

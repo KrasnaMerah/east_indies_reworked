@@ -680,6 +680,49 @@ characters={
 		}	
 	}
 
+	RAJ_GOE_subbier_appadurai_ayer = {
+		name = RAJ_GOE_subbier_appadurai_ayer
+		portraits = {
+			civilian = {
+				small = GFX_portrait_RAJ_subbier_appadurai_ayer_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = RAJ_GOE_subbier_appadurai_ayer
+			allowed = {
+				original_tag = RAJ
+				has_dlc = "Graveyard of Empires"
+			}
+			visible = {
+				OR = {
+					has_completed_focus = RAJ_azad_hind_dlc_radio
+					RAJ_forward_bloc_branch_open = yes
+				}
+			}
+			available = {
+				has_completed_focus = RAJ_azad_hind_dlc_radio
+			}
+			on_add = {
+				hidden_effect = {
+					ROOT = {
+						set_country_flag = RAJ_GOE_ayer_in_cabinet
+					}
+				}
+			}
+			on_remove = {
+				hidden_effect = {
+					ROOT = {
+						clr_country_flag = RAJ_GOE_ayer_in_cabinet
+					}
+				}
+			}
+			traits = {
+				RAJ_GOE_minister_of_publicity_and_propaganda
+			}
+		}
+	}
+
 	RAJ_GOE_mohammed_zaman_kiani = {
 		name = RAJ_GOE_mohammed_zaman_kiani
 		portraits = {
@@ -1584,6 +1627,28 @@ characters={
 		}
 	}
 
+	RAJ_GOE_asghar_khan = {
+		name = RAJ_GOE_asghar_khan
+		portraits = {
+			army = {
+				small = GFX_portrait_RAJ_asghar_khan_small
+			}
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = RAJ_GOE_asghar_khan
+			allowed = {
+				original_tag = RAJ
+			}
+			traits = {
+				air_chief_night_operations_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
 
 	### MILITARY HIGH COMMAND ###
 
@@ -1675,6 +1740,30 @@ characters={
 			}
 			traits = {
 				air_close_air_support_3
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	RAJ_GOE_richard_peirse = {
+		name = RAJ_GOE_richard_peirse
+		portraits = {
+			army = {
+				small = GFX_portrait_RAJ_richard_peirse_small
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = RAJ_GOE_richard_peirse
+			ledger = air
+			allowed = {
+				original_tag = RAJ
+			}
+			traits = {
+				air_strategic_bombing_2
 			}
 			cost = 100
 			ai_will_do = {
@@ -2066,6 +2155,22 @@ characters={
 		#country_leader = {
 		#	ideology = despotism
 		#	traits = { RAJ_heir_of_the_empire }
+		#	expire = "1965.1.1.1"
+		#	id = -1
+		#}
+	}
+
+	RAJ_abdul_ghaffar_khan = {
+		name = RAJ_abdul_ghaffar_khan
+		portraits = {
+			civilian = {
+				large = GFX_portrait_RAJ_abdul_ghaffar_khan
+				small = GFX_portrait_RAJ_abdul_ghaffar_khan_small
+			}
+		}
+		#country_leader = {
+		#	ideology = despotism
+		#	traits = { RAJ_khudai_khidmatgar_leader }
 		#	expire = "1965.1.1.1"
 		#	id = -1
 		#}

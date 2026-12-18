@@ -418,7 +418,7 @@ intelligence_agency = {
 
 intelligence_agency = {
 	
-	picture = GFX_agency_logo_eth_fetno_derash
+	picture = GFX_intelligence_agency_logo_eth_fetno_derash
 	names = { fetno_derash arbegnoch }
 	
 	default = { 
@@ -601,6 +601,19 @@ intelligence_agency = {
 }
 
 intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_AST_investigation_branch
+	names = { "The Investigation Branch" }
+
+	default = {
+		original_tag = AST
+	}
+	available = {
+		original_tag = AST
+	}
+}
+
+intelligence_agency = {
 	
 	picture = GFX_intelligence_agency_logo_AUS_evidenzbureau
 	names = { "Evidenzbureau" }
@@ -701,10 +714,17 @@ intelligence_agency = {
 	
 	default = { 
 		tag = AFG 
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
 	} 
 	available = { 
 		original_tag = AFG 
-		has_government = neutrality
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
 	}
 }
 
@@ -715,6 +735,7 @@ intelligence_agency = {
 	
 	default = { 
 		tag = AFG 
+		has_government = communism
 	} 
 	available = { 
 		original_tag = AFG 
@@ -729,6 +750,7 @@ intelligence_agency = {
 	
 	default = { 
 		tag = AFG 
+		has_government = democratic
 	} 
 	available = { 
 		original_tag = AFG 
@@ -752,12 +774,33 @@ intelligence_agency = {
 
 intelligence_agency = {
 
-	picture = GFX_intelligence_agency_logo_RAJ_RAW
-	names = { "Research and Analysis Wing" } 
+	picture = GFX_intelligence_agency_logo_cze
+	names = { "2. oddelení Hl. štábu" }	#technically ě but the font doesn't support that
+	
+	available = { always = yes }
+	
+	default = { tag = CZE }
+	available = { original_tag = CZE }
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_RAJ_IB
+	names = { "Intelligence Bureau" }
 	
 	default = { 
 		tag = RAJ 
 	} 
+	available = {
+		original_tag = RAJ
+	}
+}
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_RAJ_RAW
+	names = { "Research and Analysis Wing" }
+	
 	available = { 
 		original_tag = RAJ 
 	}

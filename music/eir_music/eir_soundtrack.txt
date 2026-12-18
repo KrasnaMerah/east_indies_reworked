@@ -157,6 +157,20 @@ music = {
 }
 
 music = {
+	song = "bungaanggrek"
+	chance = {
+		modifier = {
+			factor = 5
+			has_war = no
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
 	song = "giyuguninstr"
 	chance = {
 		modifier = {

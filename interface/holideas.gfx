@@ -816,8 +816,8 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_idea_indonesia_sutomo"
-		texturefile = "gfx/ideas/INS/idea_ins_sutomo.dds"
+		name = "GFX_idea_indonesia_dr_sutomo"
+		texturefile = "gfx/ideas/INS/idea_ins_dr_sutomo.dds"
 	}
 
 	spriteType = {
@@ -1686,7 +1686,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_portrait_indonesia_sutomo"
+		name = "GFX_portrait_indonesia_dr_sutomo"
 		texturefile = "gfx/leaders/INS/portrait_ins_sutomo.dds"
 	}
 

@@ -14,6 +14,30 @@ characters = {
 		}
 	}
 
+	BRM_ne_win = {
+		name = BRM_ne_win
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BRM_ne_win
+			}
+		}
+		corps_commander = {
+			visible = { 
+				OR = {
+					is_subject = no
+					has_government = communism
+				}
+			}
+			traits = { jungle_rat }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+
 	BRM_ba_maw = {
 		name = BRM_ba_maw
 		portraits = {
@@ -26,6 +50,21 @@ characters = {
 			traits = { mon_dynasty_descendant }
 			expire = "1965.1.1.1"
 			id = -1
+		}
+		field_marshal = {
+			visible = { 
+				OR = {
+					is_subject = no
+					has_government = fascism
+				}
+			}
+			traits = { scavenger jungle_rat }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			legacy_id = -1
 		}
 	}
 
@@ -90,6 +129,7 @@ characters = {
 	BRM_acgs={
 		advisor={
 			slot = air_chief
+			cost = 100
 			idea_token = BRM_acgs
 			allowed  = {
 					original_tag  = BRM
@@ -111,6 +151,7 @@ characters = {
 	BRM_acr={
 		advisor={
 			slot = air_chief
+			cost = 100
 			idea_token = BRM_acr
 			allowed  = {
 					original_tag  = BRM
@@ -150,6 +191,7 @@ characters = {
 	BRM_ncm={
 		advisor={
 			slot = navy_chief
+			cost = 100
 			idea_token = BRM_ncm
 			allowed  = {
 					original_tag  = BRM
@@ -259,6 +301,7 @@ characters = {
 	BRM_aa2={
 		advisor={
 			slot = high_command
+			cost = 100
 			idea_token = BRM_aa2
 			ledger  = army 
 				allowed  = {
@@ -281,6 +324,7 @@ characters = {
 	BRM_awt={
 		advisor={
 			slot = theorist
+			cost = 100
 			idea_token = BRM_awt
 			ledger  = air 
 				allowed  = {
@@ -300,6 +344,7 @@ characters = {
 	BRM_acas={
 		advisor={
 			slot = high_command
+			cost = 100
 			idea_token = BRM_acas
 			ledger  = air 
 				allowed  = {
@@ -322,6 +367,7 @@ characters = {
 	BRM_mt={
 		advisor={
 			slot = theorist
+			cost = 100
 			idea_token = BRM_mt
 			ledger  = army 
 				allowed  = {
@@ -341,6 +387,7 @@ characters = {
 	BRM_nccr={
 		advisor={
 			slot = navy_chief
+			cost = 100
 			idea_token = BRM_nccr
 			allowed  = {
 					original_tag  = BRM
@@ -362,6 +409,7 @@ characters = {
 	BRM_ai2={
 		advisor={
 			slot = high_command
+			cost = 100
 			idea_token = BRM_ai2
 			ledger  = army 
 				allowed  = {
@@ -384,6 +432,7 @@ characters = {
 	BRM_ncs={
 		advisor={
 			slot = high_command
+			cost = 100
 			idea_token = BRM_ncs
 			ledger  = navy 
 				allowed  = {
@@ -406,6 +455,7 @@ characters = {
 	BRM_aco2={
 		advisor={
 			slot = army_chief
+			cost = 100
 			idea_token = BRM_aco2
 			allowed  = {
 					original_tag  = BRM
@@ -427,6 +477,7 @@ characters = {
 	BRM_acd2={
 		advisor={
 			slot = army_chief
+			cost = 100
 			idea_token = BRM_acd2
 			allowed  = {
 					original_tag  = BRM
@@ -448,6 +499,7 @@ characters = {
 	BRM_nt={
 		advisor={
 			slot = theorist
+			cost = 100
 			idea_token = BRM_nt
 			ledger  = navy 
 				allowed  = {
@@ -467,6 +519,7 @@ characters = {
 	BRM_ar={
 		advisor={
 			slot = high_command
+			cost = 100
 			idea_token = BRM_ar
 			ledger  = army 
 				allowed  = {

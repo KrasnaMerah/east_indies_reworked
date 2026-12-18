@@ -891,6 +891,11 @@
  ISR_democratic_party:0 "Mapai"
  ISR_fascism_party:0 "Helpam"
  ISR_neutrality_party:0 "Central Council"
+ IDC_fascism_party:0 "Reformation Society"
+ IDC_democratic_party:0 "Can Lao"
+ IDC_communism_party:0 "CPI"
+ IDC_communism_party_long:0 "Communist Party of Indochina"
+ IDC_neutrality_party:0 "VNQDD"
  VIN_fascism_party:0 "Vietnamese Restoration League" #or Reformation Society   
  VIN_democratic_party:0 "Can Lao Party" #formed in early 50s
  VIN_communism_party:0 "Communist Party of Vietnam" #Viet Minh was more important in early years

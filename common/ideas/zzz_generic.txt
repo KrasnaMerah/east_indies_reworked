@@ -100,6 +100,22 @@ ideas = {
 				}
 			}		
 		}
+
+#		sp_multi_charge_large_caliber_gun_small_size_ns = { #MM: Used for Small version of V-3 SP. Uncomment if Code Support gets implemented 
+#			allowed = {
+#				always = no
+#			}
+#
+#			allowed_civil_war = {
+#				always = yes
+#			}
+#			
+#			removal_cost = -1
+#			
+#			modifier = {
+#				production_speed_mega_gun_emplacement_factor = 0.5
+#			}
+#		}
 	}
 
 	# Special ones that can be applied on other countries through focus system.
@@ -1303,6 +1319,14 @@ ideas = {
 				production_cost_max_ship_hull_heavy = 10000
 				production_cost_max_ship_hull_carrier = 9500
 			}
+
+			on_add = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
+			}
+
+			on_remove = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
+			}
 		}
 		MTG_naval_treaty_adherent_reduced = {
 
@@ -1323,6 +1347,14 @@ ideas = {
 				production_cost_max_ship_hull_heavy = 12000
 				production_cost_max_ship_hull_carrier = 10500
 			}
+
+			on_add = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
+			}
+
+			on_remove = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
+			}
 		}
 		MTG_naval_treaty_cheating = {
 			name = MTG_naval_treaty_adherent
@@ -1339,9 +1371,17 @@ ideas = {
 			picture = MTG_naval_treaty_adherent
 			
 			modifier = {
-				production_cost_max_ship_hull_cruiser = 5700
-				production_cost_max_ship_hull_heavy = 11500
-				production_cost_max_ship_hull_carrier = 10250
+				production_cost_max_ship_hull_cruiser = 6200
+				production_cost_max_ship_hull_heavy = 12500
+				production_cost_max_ship_hull_carrier = 11000
+			}
+
+			on_add = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
+			}
+
+			on_remove = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
 			}
 		}
 		MTG_naval_treaty_cheating_reduced = {
@@ -1359,9 +1399,17 @@ ideas = {
 			picture = MTG_naval_treaty_adherent_reduced
 			
 			modifier = {
-				production_cost_max_ship_hull_cruiser = 6500
-				production_cost_max_ship_hull_heavy = 14000
-				production_cost_max_ship_hull_carrier = 10750
+				production_cost_max_ship_hull_cruiser = 7000
+				production_cost_max_ship_hull_heavy = 15000
+				production_cost_max_ship_hull_carrier = 12000
+			}
+
+			on_add = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
+			}
+
+			on_remove = {
+				MTG_naval_treaty_sync_ui_membership_effect = yes
 			}
 		}
 
@@ -1443,7 +1491,7 @@ ideas = {
 			picture = generic_tank_manufacturer_1
 			
 			allowed = {
-				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = BEL tag = CZE tag = FIN tag = INS } }
+				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = BEL tag = CZE tag = FIN tag = SLO tag = RKH tag = INS } }
 				NOT = {
 					has_allowed_idea_with_traits = { idea = tank_manufacturer limit = 1 }
 				}
@@ -1492,6 +1540,8 @@ ideas = {
 						has_dlc = "Gotterdammerung"
 					}
 				}
+
+				PHI_SEA = no
 			}
 			
 			cost = 150
@@ -1514,7 +1564,7 @@ ideas = {
 			picture = generic_naval_manufacturer_1
 
 			allowed = {
-				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = SWE tag = HUN tag = CZE tag = FIN tag = INS } }
+				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = SWE tag = HUN tag = CZE tag = FIN tag = RKH tag = INS } }
 				NOT = {
 					has_allowed_idea_with_traits = { idea = naval_manufacturer limit = 1 }
 				}
@@ -1567,6 +1617,15 @@ ideas = {
 						has_dlc = "Gotterdammerung"
 					}
 				}
+
+				NOT = {
+					AND = {
+						tag = INS
+						has_dlc = "Thunder at Our Gates"
+					}
+				}
+
+				PHI_SEA = no
 			}
 			
 			cost = 150
@@ -1643,6 +1702,13 @@ ideas = {
 					}
 				}
 
+				NOT = {
+					AND = {
+						tag = INS
+						has_dlc = "Thunder at Our Gates"
+					}
+				}
+
 				PHI_SEA = no
 			}
 			
@@ -1661,7 +1727,7 @@ ideas = {
 			picture = generic_air_manufacturer_3
 
 			allowed = {
-				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = ROM tag = FIN tag = INS } }
+				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = ROM tag = FIN tag = SLO tag = CZE tag = INS } }
 				NOT = {
 					has_allowed_idea_with_traits = { idea = medium_aircraft_manufacturer limit = 1 }
 				}
@@ -1714,6 +1780,15 @@ ideas = {
 						has_dlc = "Gotterdammerung"
 					}
 				}
+
+				NOT = {
+					AND = {
+						tag = INS
+						has_dlc = "Thunder at Our Gates"
+					}
+				}
+
+				PHI_SEA = no
 			}
 			
 			cost = 150
@@ -1784,6 +1859,13 @@ ideas = {
 					}
 				}
 
+				NOT = {
+					AND = {
+						tag = INS
+						has_dlc = "Thunder at Our Gates"
+					}
+				}
+
 				PHI_SEA = no
 			}
 			
@@ -1802,7 +1884,7 @@ ideas = {
 			picture = generic_naval_manufacturer_2
 
 			allowed = {
-				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = CAN tag = ROM tag = YUG tag = FIN tag = INS } }
+				NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = CAN tag = ROM tag = YUG tag = FIN tag = CZE tag = SLO tag = RKH tag = INS } }
 				NOT = {
 					has_allowed_idea_with_traits = { idea = naval_aircraft_manufacturer limit = 1 }
 				}
@@ -1851,7 +1933,14 @@ ideas = {
 						has_dlc = "Gotterdammerung"
 					}
 				}
-				
+
+				NOT = {
+					AND = {
+						tag = INS
+						has_dlc = "Thunder at Our Gates"
+					}
+				}
+
 				PHI_SEA = no
 			}
 			
@@ -1955,6 +2044,16 @@ ideas = {
 						has_dlc = "No Compromise, No Surrender"
 					}
 				}
+				NOT = {
+					AND = {
+						OR = {
+							original_tag = SIA
+							original_tag = AST
+						}
+
+						has_dlc = "Thunder at Our Gates"
+					}
+				}
 			}
 			
 			cost = 150
@@ -2046,6 +2145,12 @@ ideas = {
 							original_tag = PHI
 #						}
 						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+				NOT = {
+					AND = {
+						original_tag = AST
+						has_dlc = "Thunder at Our Gates"
 					}
 				}
 			}
